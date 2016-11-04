@@ -1,0 +1,6 @@
+[miniconda]: http://conda.pydata.org/miniconda.html
+This page describes steps to setup chmutil on rocce cluster. It is assumed the reader already has an account on the **rocce** and is able to ssh to the cluster.
+
+### Setting up python on rocce
+
+**chmutil** is built to be installed via **pip**. Unfortunately this is not setup on **rocce** so to get around it we will use 
