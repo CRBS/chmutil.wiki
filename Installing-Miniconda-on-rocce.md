@@ -22,6 +22,7 @@ bash Miniconda2-latest-Linux-x86_64.sh
 
 ```Bash
 echo 'export PATH="$HOME/miniconda2/bin:$HOME/.local/bin:$PATH"' >> ~/.bash_profile
+echo 'export LC_ALL=C' >> ~/.bash_profile
 source ~/.bash_profile
 ```
 
