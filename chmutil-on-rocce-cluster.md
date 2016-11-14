@@ -3,4 +3,4 @@ This page describes steps to setup chmutil on rocce cluster. It is assumed the r
 
 ### Setting up python on rocce
 
-**chmutil** is built to be installed via **pip**. Unfortunately this is not setup on **rocce** so to get around it we will use 
+**chmutil** is built to be installed via **pip**. Unfortunately this is not setup on **rocce** so to get around it we will use [Miniconda which can be installed by following instructions here][miniconda] 
