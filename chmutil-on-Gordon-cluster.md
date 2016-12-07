@@ -14,6 +14,9 @@ To load Python for the current terminal run this:
 
 ```Bash
 module load python/2.7.10
+# if error is returned about modules not found remove
+# the # on the next line and run that command and try again:
+# source /etc/profile.d/modules.sh 
 ```
 
 TO make the above change permanent for future shells do the following on [Gordon][gordon]:
