@@ -1,6 +1,6 @@
 This page shows the file and directory structure of a CHM job. 
 
-Structure in a tree view:
+Structure in a tree view with descriptions of files and directories below:
 
 ```Bash
 .
@@ -19,3 +19,5 @@ Structure in a tree view:
 |-- runjobs.CLUSTER
 `-- runmerge.CLUSTER
 ```
+
+##### base.chm.tasks.list
