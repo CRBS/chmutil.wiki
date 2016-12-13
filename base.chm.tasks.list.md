@@ -26,8 +26,9 @@ KEY = VALUE
 
 * **overlapsize** Size of overlap in pixels. Basically this sets a border **WidthxHeight** within the **tilesize** that CHM should analyze and then basically throw away. This helps CHM produce better segmentation on features that cross the edges of a tile. The negative with increasing this value is increased computation cost since effectively it shrinks the tiles being analyzed. 
 
-* **taskspernode** Number of tasks to run concurrently on a single compute node. This value needs to be set carefully cause it is possible to overload a compute node and cause jobs to fail or even take down the node. Default is to run 8 on Gordon, 11 on Comet, and 1 on rocce. 
+* **disablehisteqimages** (True|False) Disables default histogram equalization CHM performs on the input image before running segmentation. If set to **False**, the input image is equalized to the images used in training the **model**
 
+* **taskspernode** Number of tasks to run concurrently on a single compute node. This value needs to be set carefully cause it is possible to overload a compute node and cause jobs to fail or even take down the node. Default is to run 8 on Gordon, 11 on Comet, and 1 on rocce. 
 
 * **cluster** Cluster the job has been generated for. 
 
