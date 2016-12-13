@@ -38,7 +38,9 @@ KEY = VALUE
 
 * **inputimage** Relative path to input image being analyzed by Task. The value of **images** key is prepended to this path.
 
-** **args** Command line arguments passed to **CHM** task. **-t #,#** tell the task what tiles to analyze.
+* **args** Command line arguments passed to **CHM** task. **-t #,#** tell the task what tiles to analyze.
+
+* **outputimage** Relative path CHM should write probability image to. The key value of **jobdir**/chmrun is prepended to this path. 
 
 
 **Example:**
