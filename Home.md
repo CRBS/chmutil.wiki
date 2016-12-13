@@ -4,7 +4,7 @@
 
 **chmutil** is an application that when given a set of images and a trained CHM model, generates a set of jobs to run CHM on the input images. These jobs are suitable to run on HPC resources such as ([Gordon][gordon], [Rocce][rocce], and [Comet][comet]).
 
-**Overview of how jobs are run:**
+**Overview of process:**
 
 ![chmutil job overview](https://github.com/CRBS/chmutil/blob/master/images/chmutil.png)
 
