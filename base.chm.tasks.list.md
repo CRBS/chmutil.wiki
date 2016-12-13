@@ -8,7 +8,7 @@ KEY = VALUE
 KEY = VALUE
 ````
 
-##### Described below are the common keys in the **DEFAULT** section
+##### Described below are the common keys in the **[DEFAULT]** section
 
 * **chmutilversion** -- Outputs version of chmutil as obtained by **createchmjob.py --version**
 
@@ -22,9 +22,22 @@ KEY = VALUE
 
 * **tilespertask** Number of tiles each CHM job should analyze. Each tile is defined by -t ROW,COL flag seen in the **[#]** jobs below. 
 
+* **tilesize** Size of tiles in pixels CHM should analyze. Format is **WidthxHeight**
+
+* **overlapsize** Size of overlap in pixels. Basically this sets a border **WidthxHeight** within the **tilesize** that CHM should analyze and then basically throw away. This helps CHM produce better segmentation on features that cross the edges of a tile. The negative with increasing this value is increased computation cost since effectively it shrinks the tiles being analyzed. 
+
 * **taskspernode** Number of tasks to run concurrently on a single compute node. This value needs to be set carefully cause it is possible to overload a compute node and cause jobs to fail or even take down the node. Default is to run 8 on Gordon, 11 on Comet, and 1 on rocce. 
 
+
 * **cluster** Cluster the job has been generated for. 
+
+##### Described below are the common keys in the **[SECTION]** section
+
+**NOTE:** In a configuration file **SECTION** is replaced with a number (ie 1, 2, 3...) known as a task id and corresponds to an individual CHM task. 
+
+* **inputimage** Relative path to input image being analyzed by Task. The value of **images** key is prepended to this path.
+
+** **args** Command line arguments passed to **CHM** task. **-t #,#** tell the task what tiles to analyze.
 
 
 **Example:**
