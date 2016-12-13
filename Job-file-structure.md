@@ -21,5 +21,5 @@ Structure in a tree view with descriptions of files and directories below:
 `-- runmerge.CLUSTER
 ```
 
-##### [base.chm.tasks.list](base.chm.tasks.list)
+##### [base.chm.tasks.list](base.chm.tasks.list) main configuration file for CHM jobs
 
