@@ -8,7 +8,7 @@ KEY = VALUE
 KEY = VALUE
 ````
 
-Described below are the common keys in the **DEFAULT** section:
+##### Described below are the common keys in the **DEFAULT** section
 
 * **chmutilversion** -- Outputs version of chmutil as obtained by **createchmjob.py --version**
 
