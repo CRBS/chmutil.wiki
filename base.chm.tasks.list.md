@@ -22,6 +22,10 @@ Described below are the common keys in the **DEFAULT** section:
 
 * **tilespertask** Number of tiles each CHM job should analyze. Each tile is defined by -t ROW,COL flag seen in the **[#]** jobs below. 
 
+* **taskspernode** Number of tasks to run concurrently on a single compute node. This value needs to be set carefully cause it is possible to overload a compute node and cause jobs to fail or even take down the node. Default is to run 8 on Gordon, 11 on Comet, and 1 on rocce. 
+
+* **cluster** Cluster the job has been generated for. 
+
 
 **Example:**
 ```Bash
