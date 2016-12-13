@@ -1,3 +1,4 @@
+[configparser]: https://docs.python.org/3/library/configparser.html
 This page shows the file and directory structure of a CHM job. 
 
 Structure in a tree view with descriptions of files and directories below:
@@ -21,9 +22,32 @@ Structure in a tree view with descriptions of files and directories below:
 ```
 
 ##### base.chm.tasks.list
-This is the main configuration file for CHM jobs. 
+This is the main configuration file for CHM jobs. Since chmutil is a Python application [ConfigParser][configparser] is used for the configuration which follows this format:
 
-Example:
+```Bash
+[DEFAULT]
+KEY = VALUE
+
+[SECTION]
+KEY = VALUE
+````
+
+Described below are the common keys in the **DEFAULT** section:
+
+* **chmutilversion** -- Outputs version of chmutil as obtained by **createchmjob.py --version**
+
+* **jobdir** Full path to job directory. This path is prepended to relative paths for CHM jobs making it easy to move this whole job to another filesystem or directory path.
+
+* **images** Full path to input images. This path is prepended to relative image paths for CHM jobs making adjustment easy.
+
+* **chmbin** Full path to CHM singularity image 
+
+* **model** Full path to CHM trained model directory
+
+* **tilespertask** Number of tiles each CHM job should analyze. Each tile is defined by -t ROW,COL flag seen in the **[#]** jobs below. 
+
+
+**Example:**
 ```Bash
 [DEFAULT]
 chmutilversion = 0.4.0
