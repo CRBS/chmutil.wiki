@@ -22,5 +22,5 @@ Structure in a tree view with descriptions of files and directories below:
 ```
 
 ##### [base.chm.tasks.list](base.chm.tasks.list)
-* Main configuration file for CHM jobs
+* Main configuration file for CHM job. Created when **createchmjob.py** is run.
 
