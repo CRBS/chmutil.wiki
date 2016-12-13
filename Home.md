@@ -8,24 +8,19 @@
 
 ![chmutil job overview](https://github.com/CRBS/chmutil/blob/master/images/chmutil.png)
 
-CHM requires TWO phases of processing.
-
-In the FIRST phase CHM tasks are run which work on tiles of each
-image in the input. This is done to parallelize the processing
+CHM requires TWO phases of processing. In the **FIRST** phase CHM tasks are run which analyze sets of tiles on the input images. This is done to parallelize the processing
 as well as reduce the memory footprint of CHM which gets huge on
-tiles larger then 1000x1000. For example tiles of 500x500 easily
+tiles larger then 1,000x1,000. For example, tiles of 500x500 easily
 use 4 to 6 gigabytes of ram. These tiles are stored on the
-filesystem under <outdir>/chmrun/tiles/<image.png> directories
-described below.
+filesystem under **<jobdir>/chmrun/tiles/<image.png>** directories.
 
-In the SECOND phase merge tasks are run which combine the tiles
+In the SECOND phase, merge tasks are run which combine the tiles
 into what are known as probability maps. Probability maps are
 simply greyscale 8-bit images (values 0-255)
 of the same size as in the input images where the intensity of
 the pixel correlates to the probability that it belongs to the
 feature trained for in the trained model. The probability maps
-are stored in <outdir>/chmrun/probmaps directory described
-below.
+are stored in **<jobdir>/chmrun/probmaps** directory.
 
 
 
