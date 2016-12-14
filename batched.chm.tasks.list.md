@@ -5,7 +5,7 @@ Configuration file that defines how CHM tasks are batched on compute nodes.
 taskids = COMMA DELIMITED LIST OF TASK IDS
 ```
 
-The value inside **[\#]** is a number that corresponds to a CHM task (ie 1, 2, 3, etc..) in [base.chm.tasks.list](base.chm.tasks.list) 
+The value inside **[\#]** is a number that corresponds to a batch task id  (ie 1, 2, 3, etc..) This value is passed to **chmrunner.py** which in turn parses the **taskid** field and runs the corresponding task ids as CHM tasks from the  [base.chm.tasks.list](base.chm.tasks.list) configuration file.
 
 
 **Example:**
