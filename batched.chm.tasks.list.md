@@ -5,6 +5,9 @@ Configuration file that defines how CHM tasks are batched on compute nodes.
 taskids = COMMA DELIMITED LIST OF TASK IDS
 ```
 
+The value inside **[#]** is a number that corresponds to a CHM task (ie 1, 2, 3, etc..) in [base.chm.tasks.list](base.chm.tasks.list) 
+
+
 **Example:**
 
 ```Bash
