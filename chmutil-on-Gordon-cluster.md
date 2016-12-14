@@ -25,6 +25,7 @@ For **[Bash][bash]** shell, append the above to **~/.bashrc** file like so:
 
 ```Bash
 echo "module load python/2.7.10" >> ~/.bashrc
+echo "module load singularity/2.1.2" >> ~/.bashrc
 source ~/.bashrc
 ```
 
