@@ -36,3 +36,22 @@ Structure in a tree view with descriptions of files and directories below:
 ##### [batched.merge.tasks.list](batched.merge.tasks.list)
 
 * Batched merge task configuration file. This defines how the merge tasks in [base.merge.tasks.list](base.merge.tasks.list) are batched on individual compute nodes in the cluster. Created when **checkchmjob.py <jobdir> --submitted** is run.
+
+##### chmrun/
+
+* Base directory where all job output is written. This directory will always be named this. 
+
+##### chmrun/mergestdout/
+
+* Directory containing output from merge tasks. Merge tasks are directed to write to this path via **runjobs.CLUSTER** queue submit script file.
+
+##### chmrun/overlaymaps/
+
+* Directory containing output images that are an overlay of the merged probability maps on top of the original input images. These images are created when the merge tasks are run.
+
+##### chmrun/overlaymaps/
+
+* Directory containing output merged probability maps. These images are created when the merge tasks are run.
+
+
+
