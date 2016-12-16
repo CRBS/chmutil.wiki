@@ -32,3 +32,7 @@ Structure in a tree view with descriptions of files and directories below:
 ##### [base.merge.tasks.list](base.merge.tasks.list)
 
 * Configuration of merge tasks. Created when **createchmjob.py** is run.
+
+##### [batched.merge.tasks.list](batched.merge.tasks.list)
+
+* Batched merge task configuration file. This defines how the merge tasks in [base.merge.tasks.list](base.merge.tasks.list) are batched on individual compute nodes in the cluster. Created when **checkchmjob.py <jobdir> --submitted** is run.
