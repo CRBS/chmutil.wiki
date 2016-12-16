@@ -1,3 +1,5 @@
+[configparser]: https://pypi.python.org/pypi/configparser
+
 This is the main configuration file for CHM jobs. Since chmutil is a Python application [ConfigParser][configparser] is used for the configuration which follows this format:
 
 ```Bash
