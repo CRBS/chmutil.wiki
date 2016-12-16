@@ -27,3 +27,23 @@ KEY = VALUE
 **outputimage** Relative path for destination of merged probability map. The value of **jobdir**/chmrun is prepended to this path.
 
 **overlayoutputimage** Relative path for destination of merged probability map overlayed on top of original input image. The value of **jobdir**/chmrun is prepended to this path.
+
+**Example:**
+
+```Bash
+[DEFAULT]
+mergetilesbin = /home/foo/.local/bin/mergetiles.py
+images = /foo/images
+jobdir = /foo/run1
+cluster = comet
+
+[1]
+inputimagedir = tiles/bin1-3view-final.1438.png
+outputimage = probmaps/bin1-3view-final.1438.png
+overlayoutputimage = overlaymaps/bin1-3view-final.1438.png
+
+[2]
+inputimagedir = tiles/bin1-3view-final.1444.png
+outputimage = probmaps/bin1-3view-final.1444.png
+overlayoutputimage = overlaymaps/bin1-3view-final.1444.png
+```
