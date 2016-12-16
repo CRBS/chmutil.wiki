@@ -22,8 +22,13 @@ Structure in a tree view with descriptions of files and directories below:
 ```
 
 ##### [base.chm.tasks.list](base.chm.tasks.list)
-* Main configuration file for CHM job. Created when **createchmjob.py** is run.
+
+* Main configuration file for CHM job. Created when **createchmjob.py** is run and contains CHM tasks to run.
 
 ##### [batched.chm.tasks.list](batched.chm.tasks.list)
 
 * Batched CHM task configuration file. This defines how the CHM tasks in [base.chm.tasks.list](base.chm.tasks.list) are batched on individual compute nodes in the cluster. Created when **checkchmjob.py <jobdir> --submitted** is run.
+
+##### [base.merge.tasks.list](base.merge.tasks.list)
+
+* Configuration of merge tasks. Created when **createchmjob.py** is run.
