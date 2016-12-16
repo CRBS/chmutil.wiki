@@ -43,7 +43,7 @@ Structure in a tree view with descriptions of files and directories below:
 
 ##### chmrun/mergestdout/
 
-* Directory containing output from merge tasks. Merge tasks are directed to write to this path via **runjobs.CLUSTER** queue submit script file.
+* Directory containing output from merge tasks. Merge tasks are directed to write to this path via **runmerge.CLUSTER** queue submit script file.
 
 ##### chmrun/overlaymaps/
 
@@ -53,5 +53,12 @@ Structure in a tree view with descriptions of files and directories below:
 
 * Directory containing output merged probability maps. These images are created when the merge tasks are run.
 
+##### chmrun/stdout/
+
+* Directory containing output from CHM tasks. CHM tasks are directed to write to this path via **runjobs.CLUSTER** queue submit script file.
+
+##### chmrun/tiles/
+
+* Directory containing directories for each input image. Within each of this input image directories the CHM tasks will write partial probability maps which will be merged by merge tasks in the SECOND phase of processing.
 
 
