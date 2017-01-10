@@ -64,3 +64,11 @@ Structure in a tree view with descriptions of files and directories below:
 ##### chmrun/tmp/
 
 * Directory containing temp standard out and standard error files for chmrunner.py and mergetilerunner.py script. Both of these scripts will create a sub directory with format **TASKID.UUID/** and under that directory will be a **stderr.txt** and a **stdout.txt** containing output from the actual merge and CHM tasks. Once the task completes this directory and files will be removed.
+
+##### runjobs.CLUSTER
+
+* CHM submit script file where **CLUSTER** will be set to **gordon, comet, rocce** This file contains necessary flags for submission to the scheduler. 
+
+##### runmerge.CLUSTER
+
+* Merge submit script file where **CLUSTER** will be set to **gordon, comet, rocce** This file contains necessary flags for submission to the scheduler. 
