@@ -61,4 +61,6 @@ Structure in a tree view with descriptions of files and directories below:
 
 * Directory containing directories for each input image. Within each of this input image directories the CHM tasks will write partial probability maps which will be merged by merge tasks in the SECOND phase of processing.
 
+##### chmrun/tmp/
 
+* Directory containing temp standard out and standard error files for chmrunner.py and mergetilerunner.py script. Both of these scripts will create a sub directory with format **TASKID.UUID/** and under that directory will be a **stderr.txt** and a **stdout.txt** containing output from the actual merge and CHM tasks. Once the task completes this directory and files will be removed.
