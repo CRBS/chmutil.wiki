@@ -53,7 +53,7 @@ jobdir = /foo/tests/chmjob/comet
 images = /foo/tests/chmjob/images
 chmbin = /foo/tests/chmjob/chm.img
 model = /foo/tests/chmjob/trainedmodel
-tilespertask = 50
+tilespertask = 7
 tilesize = 512x512
 overlapsize = 0x0
 disablehisteqimages = False
@@ -62,11 +62,11 @@ cluster = comet
 
 [1]
 inputimage = histeqimage.png
-args = -t 1,1 -t 1,2 -t 1,3 -t 1,4 -t 1,5 -t 1,6 -t 2,1 -t 2,2 -t 2,3 -t 2,4 -t 2,5 -t 2,6 -t 3,1 -t 3,2 -t 3,3 -t 3,4 -t 3,5 -t 3,6 -t 4,1 -t 4,2 -t 4,3 -t 4,4 -t 4,5 -t 4,6 -t 5,1 -t 5,2 -t 5,3 -t 5,4 -t 5,5 -t 5,6 -t 6,1 -t 6,2 -t 6,3 -t 6,4 -t 6,5 -t 6,6 -t 7,1 -t 7,2 -t 7,3 -t 7,4 -t 7,5 -t 7,6
+args = -t 1,1 -t 1,2 -t 1,3 -t 1,4 -t 1,5 -t 1,6 -t 2,1
 outputimage = tiles/histeqimage.png/001.histeqimage.png
 
 [2]
 inputimage = 1.histeqimage.png
-args = -t 1,1 -t 1,2 -t 1,3 -t 1,4 -t 1,5 -t 1,6 -t 2,1 -t 2,2 -t 2,3 -t 2,4 -t 2,5 -t 2,6 -t 3,1 -t 3,2 -t 3,3 -t 3,4 -t 3,5 -t 3,6 -t 4,1 -t 4,2 -t 4,3 -t 4,4 -t 4,5 -t 4,6 -t 5,1 -t 5,2 -t 5,3 -t 5,4 -t 5,5 -t 5,6 -t 6,1 -t 6,2 -t 6,3 -t 6,4 -t 6,5 -t 6,6 -t 7,1 -t 7,2 -t 7,3 -t 7,4 -t 7,5 -t 7,6
+args = -t 2,2 -t 2,3 -t 2,4 -t 2,5 -t 2,6 -t 3,1 -t 3,2
 outputimage = tiles/1.histeqimage.png/001.1.histeqimage.png
 ```
