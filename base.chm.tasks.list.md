@@ -68,5 +68,5 @@ outputimage = tiles/histeqimage.png/001.histeqimage.png
 [2]
 inputimage = 1.histeqimage.png
 args = -t 2,2 -t 2,3 -t 2,4 -t 2,5 -t 2,6 -t 3,1 -t 3,2
-outputimage = tiles/1.histeqimage.png/001.1.histeqimage.png
+outputimage = tiles/1.histeqimage.png/002.histeqimage.png
 ```
