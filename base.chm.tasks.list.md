@@ -72,3 +72,10 @@ outputimage = tiles/histeqimage.png/002.histeqimage.png
 ```
 
 ![graphic showing what task one generates](images/taskone_tiles.png)
+
+The above figure shows the tiles (denoted by red grid lines and green text showing tile indexes) being analyzed in **task 1**
+
+![graphic showing what task two generates](images/tasktwo_tiles.png)
+
+This figure shows the tiles being analyzed in **task 2**
+
