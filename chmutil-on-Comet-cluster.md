@@ -4,11 +4,11 @@
 [bash]: https://en.wikipedia.org/wiki/Bash_(Unix_shell)
 This page describes steps to setup chmutil on **[Comet][comet]** cluster. It is assumed the reader already has an account on the **[Comet][comet]** and is able to ssh to the cluster.
 
-### Setting up python on Gordon
+### Setting up python on Comet
 
 #### Step 1) Load Python module
 
-[Gordon][gordon] uses the [Environment Modules][modules] package to configure user environments. By default python is not loaded in a user's environment. 
+[Comet][comet] uses the [Environment Modules][modules] package to configure user environments. By default python is not loaded in a user's environment. 
 
 To load Python for the current terminal run this:
 
