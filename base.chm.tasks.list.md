@@ -70,3 +70,5 @@ inputimage = 1.histeqimage.png
 args = -t 2,2 -t 2,3 -t 2,4 -t 2,5 -t 2,6 -t 3,1 -t 3,2
 outputimage = tiles/1.histeqimage.png/002.histeqimage.png
 ```
+
+![graphic showing what task one generates](images/taskone_tiles.png)
