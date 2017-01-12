@@ -40,8 +40,6 @@ source ~/.bashrc
 
 #### Step 3) Install [chmutil][chmutil]
 
-**NOTE:** THIS IS NOT WORKING YET CAUSE chmutil is NOT in pypi at the moment.
-
 ```Bash
 pip install --user chmutil
 ```
