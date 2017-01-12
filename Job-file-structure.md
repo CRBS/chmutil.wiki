@@ -17,6 +17,7 @@ Structure in a tree view with descriptions of files and directories below:
 |   |-- tiles/
 |   |   `-- DIRECTORY FOR EACH INPUT IMAGE/
 |   `-- tmp/
+|-- readme.txt
 |-- runjobs.CLUSTER
 `-- runmerge.CLUSTER
 ```
@@ -64,6 +65,10 @@ Structure in a tree view with descriptions of files and directories below:
 ##### chmrun/tmp/
 
 * Directory containing temp standard out and standard error files for chmrunner.py and mergetilerunner.py script. Both of these scripts will create a sub directory with format **TASKID.UUID/** and under that directory will be a **stderr.txt** and a **stdout.txt** containing output from the actual merge and CHM tasks. Once the task completes this directory and files will be removed.
+
+##### readme.txt
+
+* Contains information about this job.
 
 ##### runjobs.CLUSTER
 
