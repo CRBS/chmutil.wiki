@@ -22,7 +22,9 @@ the pixel correlates to the probability that it belongs to the
 feature trained for in the trained model. The probability maps
 are stored in **<jobdir>/chmrun/probmaps** directory.
 
-[Job file structure](Job-file-structure)
+##### [Installing chmutil on Gordon](chmutil-on-gordon-cluster)
+
+##### [Job file structure](Job-file-structure)
 
 
 
