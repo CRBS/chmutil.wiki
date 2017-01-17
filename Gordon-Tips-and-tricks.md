@@ -1,4 +1,6 @@
-## Gordon
+[gordon]: http://www.sdsc.edu/support/user_guides/gordon.html
+
+This page contains various tips and tricks one can use on [Gordon][gordon] cluster
 
 ### To exclude nodes
 
