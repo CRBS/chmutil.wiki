@@ -48,9 +48,9 @@ Structure in a tree view with descriptions of files and directories below:
 
 ##### chmrun/overlaymaps/
 
-* Directory containing output images that are an overlay of the merged probability maps on top of the original input images. These images are created when the merge tasks are run.
+* Directory containing output images that are an overlay of the merged probability maps on top of the original input images. These images are created when the merge tasks are run. **NOT IMPLEMENTED YET**
 
-##### chmrun/overlaymaps/
+##### chmrun/probmaps/
 
 * Directory containing output merged probability maps. These images are created when the merge tasks are run.
 
