@@ -1,6 +1,6 @@
-### Gordon
+## Gordon
 
-#### To exclude nodes
+### To exclude nodes
 
 To exclude nodes on **Gordon** add this line to header section of **runjobs.gordon** after invoking **checkchmjob.py --submit**
 
