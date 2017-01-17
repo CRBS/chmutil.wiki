@@ -1,2 +1,2 @@
 
-### [Gordon](gordon-tips-and-tricks)
+### [Tips and tricks on Gordon cluster](gordon-tips-and-tricks)
