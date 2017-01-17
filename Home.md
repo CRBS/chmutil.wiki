@@ -34,6 +34,8 @@ are stored in **<jobdir>/chmrun/probmaps** directory.
 
 ##### [Job file structure](Job-file-structure)
 
+### [Tips and Tricks](tips-and-tricks)
+
 
 
 
