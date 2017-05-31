@@ -12,7 +12,6 @@ This page describes steps to setup chmutil on rocce cluster. It is assumed the r
 
 #### Step 2) Install [chmutil][chmutil]
 
-**NOTE:** THIS IS NOT WORKING YET CAUSE chmutil is NOT in pypi at the moment.
 
 ```Bash
 pip install chmutil
