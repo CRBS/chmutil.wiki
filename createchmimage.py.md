@@ -1,3 +1,5 @@
+[corgipixabay]: https://pixabay.com/photo-1600054/
+
 **createchmimage.py** will convert an to grayscale, then optionally autocontrast, blur, and downsample the image saving it in png format.
 
 By default only the conversion to grayscale is performed.
@@ -10,7 +12,7 @@ Please note, regardless of order of optional flags the perations are performed i
 4. GaussianBlur
 5. Downsample
 
-Examples below use the following image as input:
+Examples below use the following [image from Pixabay][corgipixabay] as input:
 
 ![small corgi](images/corgi_small.png)
 
