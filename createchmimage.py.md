@@ -25,7 +25,7 @@ Running with no options will convert image to grayscale and write it out as png 
 createchmimage.py corgi_small.png corgi_small_grayonly.png
 ```
 
-![small corgi](images/corgi_small_grayonly.png)
+![grayonly corgi](images/corgi_small_grayonly.png)
 
 ### Example with equalize option
 
@@ -35,7 +35,7 @@ Running with **--equalize** option
 createchmimage.py corgi_small.png corgi_small_equalize.png --equalize
 ```
 
-![small corgi](images/corgi_small_equalize.png)
+![equalize corgi](images/corgi_small_equalize.png)
 
 ### Example with autocontrast option
 
@@ -45,7 +45,7 @@ Running with **--autocontrast** option
 createchmimage.py corgi_small.png corgi_small_autocon.png --autocontrast
 ```
 
-![small corgi](images/corgi_small_autocon.png)
+![autocontrast corgi](images/corgi_small_autocon.png)
 
 
 ### Example with gaussianblur option
@@ -56,7 +56,25 @@ Running with **--gaussianblur** option
 createchmimage.py corgi_small.png corgi_small_blur.png --gaussianblur
 ```
 
-![small corgi](images/corgi_small_blur.png)
+![gaussian blur corgi](images/corgi_small_blur.png)
+
+### Example with downsample option
+
+Running with **--downsample 2** option
+
+```Bash
+createchmimage.py corgi_small.png corgi_smal_down2.png --downsample 2
+```
+
+![downsample by 2 corgi](images/corgi_small_down2.png)
+
+Running with **--downsample 4** option
+
+```Bash
+createchmimage.py corgi_small.png corgi_smal_down4.png --downsample 4
+```
+
+![downsample by 4 corgi](images/corgi_small_down4.png)
 
 
 
