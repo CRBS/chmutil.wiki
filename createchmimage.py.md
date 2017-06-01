@@ -10,6 +10,17 @@ Please note, regardless of order of optional flags the perations are performed i
 4. GaussianBlur
 5. Downsample
 
+Examples below use the following image as input:
+
+![small corgi](wiki/images/corgi_small.png)
+
+
 ### Example Grayscale conversion
+
+
+
+```Bash
+createchmimage.py corgi_small.png corgi_small_grayonly.png
+```
 
 
