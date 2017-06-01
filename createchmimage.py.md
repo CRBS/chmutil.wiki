@@ -2,12 +2,13 @@
 [corgipixabay]: https://pixabay.com/photo-1600054/
 [imageopsgrayscale]: http://pillow.readthedocs.io/en/4.1.x/reference/ImageOps.html#PIL.ImageOps.grayscale
 [imageopsequalize]: http://pillow.readthedocs.io/en/4.1.x/reference/ImageOps.html#PIL.ImageOps.equalize
+[pillow]: https://python-pillow.org/
 
 **createchmimage.py** will convert an image to grayscale, then optionally autocontrast, blur, and downsample the image saving it in [png][png] format.
 
 By default only the conversion to grayscale is performed.
 
-Please note, regardless of order of optional flags the perations are performed in this order:
+Please note, regardless of order of optional flags the operations are performed in this order utilizing the [Pillow library][pillow]:
 
 1. Grayscale
 2. Equalize
