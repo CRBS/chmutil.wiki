@@ -17,10 +17,11 @@ Examples below use the following image as input:
 
 ### Example Grayscale conversion
 
-
+Running with no options will convert image to grayscale and write it out as png file.
 
 ```Bash
 createchmimage.py corgi_small.png corgi_small_grayonly.png
 ```
 
+![small corgi](images/corgi_small_grayonly.png)
 
