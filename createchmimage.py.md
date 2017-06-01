@@ -12,7 +12,7 @@ Please note, regardless of order of optional flags the perations are performed i
 
 Examples below use the following image as input:
 
-![small corgi](wiki/images/corgi_small.png)
+![small corgi](images/corgi_small.png)
 
 
 ### Example Grayscale conversion
