@@ -27,11 +27,34 @@ createchmimage.py corgi_small.png corgi_small_grayonly.png
 
 ### Example with equalize option
 
-Running with no options will convert image to grayscale and write it out as png file.
+Running with **--equalize** option
 
 ```Bash
-createchmimage.py corgi_small.png corgi_small_grayonly.png
+createchmimage.py corgi_small.png corgi_small_equalize.png --equalize
 ```
 
-![small corgi](images/corgi_small_grayonly.png)
+![small corgi](images/corgi_small_equalize.png)
+
+### Example with autocontrast option
+
+Running with **--autocontrast** option
+
+```Bash
+createchmimage.py corgi_small.png corgi_small_autocon.png --autocontrast
+```
+
+![small corgi](images/corgi_small_autocon.png)
+
+
+### Example with gaussianblur option
+
+Running with **--gaussianblur** option
+
+```Bash
+createchmimage.py corgi_small.png corgi_small_blur.png --gaussianblur
+```
+
+![small corgi](images/corgi_small_blur.png)
+
+
 
