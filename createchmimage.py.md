@@ -1,0 +1,15 @@
+**createchmimage.py** will convert an to grayscale, then optionally autocontrast, blur, and downsample the image saving it in png format.
+
+By default only the conversion to grayscale is performed.
+
+Please note, regardless of order of optional flags the perations are performed in this order:
+
+1. Grayscale
+2. Equalize
+3. AutoContrast
+4. GaussianBlur
+5. Downsample
+
+### Example Grayscale conversion
+
+
