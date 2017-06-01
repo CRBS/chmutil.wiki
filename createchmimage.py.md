@@ -1,5 +1,6 @@
 [png]: https://en.wikipedia.org/wiki/Portable_Network_Graphics
 [corgipixabay]: https://pixabay.com/photo-1600054/
+[imageopsgrayscale]: http://pillow.readthedocs.io/en/4.1.x/reference/ImageOps.html#PIL.ImageOps.grayscale
 
 **createchmimage.py** will convert an image to grayscale, then optionally autocontrast, blur, and downsample the image saving it in [png][png] format.
 
@@ -20,7 +21,7 @@ Examples below use the following [image from Pixabay][corgipixabay] as input:
 
 ### Example invocation no options
 
-Running with no options will convert image to grayscale and write it out as png file.
+Running with no options will convert image to grayscale using [Pillow ImageOps.grayscale][imageopsgrayscale] and write the image out as [png][png] file.
 
 ```Bash
 createchmimage.py corgi_small.png corgi_small_grayonly.png
