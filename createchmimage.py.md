@@ -15,7 +15,17 @@ Examples below use the following image as input:
 ![small corgi](images/corgi_small.png)
 
 
-### Example Grayscale conversion
+### Example invocation no options
+
+Running with no options will convert image to grayscale and write it out as png file.
+
+```Bash
+createchmimage.py corgi_small.png corgi_small_grayonly.png
+```
+
+![small corgi](images/corgi_small_grayonly.png)
+
+### Example with equalize option
 
 Running with no options will convert image to grayscale and write it out as png file.
 
