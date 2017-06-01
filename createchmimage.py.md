@@ -9,3 +9,7 @@ Please note, regardless of order of optional flags the perations are performed i
 3. AutoContrast
 4. GaussianBlur
 5. Downsample
+
+### Example Grayscale conversion
+
+
