@@ -1,6 +1,6 @@
 [corgipixabay]: https://pixabay.com/photo-1600054/
 
-**createchmimage.py** will convert an to grayscale, then optionally autocontrast, blur, and downsample the image saving it in png format.
+**createchmimage.py** will convert an image to grayscale, then optionally autocontrast, blur, and downsample the image saving it in png format.
 
 By default only the conversion to grayscale is performed.
 
