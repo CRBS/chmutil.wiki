@@ -32,7 +32,7 @@ are stored in **<jobdir>/chmrun/probmaps** directory.
 
 ### Commands
 
-[createchmimage.py](createchmimage.py)
+##### [createchmimage.py](createchmimage.py)
 
 ### Structure of job
 
