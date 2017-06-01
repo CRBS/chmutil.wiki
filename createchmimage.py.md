@@ -2,6 +2,7 @@
 [corgipixabay]: https://pixabay.com/photo-1600054/
 [imageopsgrayscale]: http://pillow.readthedocs.io/en/4.1.x/reference/ImageOps.html#PIL.ImageOps.grayscale
 [imageopsequalize]: http://pillow.readthedocs.io/en/4.1.x/reference/ImageOps.html#PIL.ImageOps.equalize
+[imageopsautocontrast]: http://pillow.readthedocs.io/en/4.1.x/reference/ImageOps.html#PIL.ImageOps.autocontrast
 [pillow]: https://python-pillow.org/
 
 **createchmimage.py** will convert an image to grayscale, then optionally autocontrast, blur, and downsample the image saving it in [png][png] format.
@@ -43,7 +44,7 @@ createchmimage.py corgi_small.png corgi_small_equalize.png --equalize
 
 ### Example with autocontrast option
 
-Running with **--autocontrast** option
+Running with **--autocontrast** option will convert image to grayscale and then using [Pillow ImageOps.autocontrast][imageopsautocontrast] autocontrast the image before writing it out as a [png][png] file.
 
 ```Bash
 createchmimage.py corgi_small.png corgi_small_autocon.png --autocontrast
