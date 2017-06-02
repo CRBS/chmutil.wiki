@@ -1,0 +1,7 @@
+[mrc]: https://en.wikipedia.org/wiki/MRC_(file_format)
+[imod]: http://bio3d.colorado.edu/imod/
+
+**createtrainingmrcstack.py IS AN ALPHA IMPLEMENTATION AND MAY NOT WORK**
+
+**createtrainingmrcstack.py** creates an [MRC][mrc] file with help of [IMOD][imod] by extracting random tiles from a directory of images.
+
