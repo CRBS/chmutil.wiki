@@ -6,7 +6,7 @@
 **createtrainingmrcstack.py** creates an [MRC][mrc] file with help of [IMOD][imod] by extracting random tiles from a 
 directory of images.
 
-### WARNING: createtrainingmrcstack.py requires [IMOD][imod] which are used to create the [MRC][mrc] file.
+### NOTE: createtrainingmrcstack.py requires [IMOD][imod] which are used to create the [MRC][mrc] file.
 
 ![Overview of what createtrainingmrcstack.py does](images/createtrainingmrcstackoverview.png)
 
