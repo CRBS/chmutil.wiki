@@ -17,6 +17,8 @@ Please note, regardless of order of optional flags the operations are performed 
 4. GaussianBlur
 5. Downsample
 
+For more information invoke **createchmimage.py --help** on the command line.
+
 Examples below use the following [image from Pixabay][corgipixabay] as input:
 
 ![small corgi](images/corgi_small.png)
