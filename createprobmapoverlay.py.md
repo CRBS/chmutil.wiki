@@ -11,6 +11,11 @@ createprobmapoverlay.py baseimage.png probmap.png overlay.png
 
 Examples below use the following [image from Pixabay][corgipixabay] as input converted to grayscale with [createchmimage.py](createchmimage.py):
 
+![grayonly corgi](images/corgi_small_grayonly.png)
+
+and this probability map image:
+
+
 
 
 
