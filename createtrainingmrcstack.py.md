@@ -12,20 +12,20 @@ directory of images.
 ### NOTE: createtrainingmrcstack.py requires [IMOD][imod] which are used to create the [MRC][mrc] file.
 
 
-Example usage:
+**Example usage:**
 
 ```Bash
 createtrainingmrcstack.py ./myimages 5 ./traindata.mrc
 ```
 
-For information on commands run with **--help** flag:
+**For help run:**
 
 ```Bash
 createtrainingmrcstack.py --help
 ```
 
-### Example data
+Examples below use the following image as input:
 
-The examples below utilize the following image as input:
+![image of bubbles against backdrop of sky](images/bubbles_gray.png)
 
 
