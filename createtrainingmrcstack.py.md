@@ -12,3 +12,11 @@ Example usage:
 ```Bash
 createtrainingmrcstack.py ./myimages 5 ./traindata.mrc
 ```
+
+For information on commands run with **--help** flag:
+
+```Bash
+createtrainingmrcstack.py --help
+```
+
+
