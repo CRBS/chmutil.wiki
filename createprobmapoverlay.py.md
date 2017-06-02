@@ -1,3 +1,5 @@
+[corgipixabay]: https://pixabay.com/photo-1600054/
+
 Creates new image by overlaying a probability map, set to a user specified color, semi-transparently on top of a base image.
 
 
