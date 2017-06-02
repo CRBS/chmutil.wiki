@@ -37,7 +37,7 @@ corgi_small_overlay.png
 
 ### Example usage with opacity option
 
-The command below takes the images above and overlays them with added **--opacity** option set to 250 (valid values are 0-255). 
+The command below takes the images above and overlays them with added **--opacity** option set to 250. **--opacity** values can range between 0 and 255, where 0 means completely transparent and 255 is opaque. 
 
 ```Bash
 createprobmapoverlay.py corgi_small_grayonly.png corgi_small_probmap.png \
