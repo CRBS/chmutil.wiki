@@ -12,6 +12,11 @@ directory of images.
 
 ### NOTE: createtrainingmrcstack.py requires [IMOD][imod] which are used to create the [MRC][mrc] file.
 
+**Basic command:**
+
+```Bash
+createtrainingmrcstack.py <directory containing images> <# of random tiles to extract> <destination mrc file>
+```
 
 **Example usage:**
 
