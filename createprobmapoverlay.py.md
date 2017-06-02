@@ -41,7 +41,7 @@ The command below takes the images above and overlays them with added **--opacit
 
 ```Bash
 createprobmapoverlay.py corgi_small_grayonly.png corgi_small_probmap.png \
- corgi_small_overlay99.png --opacity 250
+ corgi_small_overlay250.png --opacity 250
 ```
 
 ![corgi blue overlay](images/corgi_small_overlay250.png)
