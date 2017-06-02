@@ -24,4 +24,8 @@ For information on commands run with **--help** flag:
 createtrainingmrcstack.py --help
 ```
 
+### Example data
+
+The examples below utilize the following image as input:
+
 
