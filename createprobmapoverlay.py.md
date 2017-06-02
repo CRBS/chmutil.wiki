@@ -1,5 +1,5 @@
 [corgipixabay]: https://pixabay.com/photo-1600054/
-
+[wget]: https://en.wikipedia.org/wiki/Wget
 Creates new image by overlaying a probability map, set to a user specified color, semi-transparently on top of a base image.
 
 
