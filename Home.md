@@ -34,6 +34,8 @@ are stored in **<jobdir>/chmrun/probmaps** directory.
 
 ##### [createchmimage.py](createchmimage.py)
 
+##### [createprobmapoverlay.py](createprobmapoverlay.py)
+
 ### Structure of job
 
 ##### [Job file structure](Job-file-structure)
