@@ -6,3 +6,9 @@ Example Usage:
 ```Bash
 createprobmapoverlay.py baseimage.png probmap.png overlay.png
 ```
+
+Examples below use the following [image from Pixabay][corgipixabay] as input converted to grayscale with [createchmimage.py](createchmimage.py):
+
+
+
+
