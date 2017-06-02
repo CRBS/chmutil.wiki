@@ -17,5 +17,10 @@ and this probability map image:
 
 ![corgi probmap](images/corgi_small_probmap.png)
 
+### Example usage
 
+```Bash
+createprobmapoverlay.py corgi_small_grayonly.png corgi_small_probmap.png corgi_small_overlay.png
+```
 
+![corgi blue overlay](images/corgi_small_overlay.png)
