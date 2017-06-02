@@ -17,6 +17,13 @@ and some of the examples use this probability map image:
 
 ![corgi probmap](images/corgi_small_probmap.png)
 
+How to download the above two images using [wget][wget]:
+
+```Bash
+wget https://raw.githubusercontent.com/wiki/CRBS/chmutil/images/corgi_small_grayonly.png
+wget https://raw.githubusercontent.com/wiki/CRBS/chmutil/images/corgi_small_probmap.png
+```
+
 ### Example usage no options
 
 The command below takes the images above and overlays them with default parameters. **createprobmapoverlay.py** by default uses blue for the overlay color and a threshold of 30% and a default opacity of 70.
