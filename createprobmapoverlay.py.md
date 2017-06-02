@@ -19,6 +19,8 @@ and this probability map image:
 
 ### Example usage
 
+The command below takes the images above and overlays them with default parameters. **createprobmapoverlay.py** by default uses blue for the overlay color and a threshold of 30%. 
+
 ```Bash
 createprobmapoverlay.py corgi_small_grayonly.png corgi_small_probmap.png corgi_small_overlay.png
 ```
