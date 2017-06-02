@@ -15,7 +15,7 @@ Examples below use the following [image from Pixabay][corgipixabay] as input con
 
 and this probability map image:
 
-
+![corgi probmap](images/corgi_small_probmap.png)
 
 
 
