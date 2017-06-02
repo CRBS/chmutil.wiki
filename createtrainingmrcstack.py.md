@@ -6,3 +6,9 @@
 **createtrainingmrcstack.py** creates an [MRC][mrc] file with help of [IMOD][imod] by extracting random tiles from a directory of images.
 
 ![Overview of what createtrainingmrcstack.py does](images/createtrainingmrcstackoverview.png)
+
+Example usage:
+
+```Bash
+createtrainingmrcstack.py ./myimages 5 ./traindata.mrc
+```
