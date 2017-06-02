@@ -1,7 +1,7 @@
 [mrc]: https://en.wikipedia.org/wiki/MRC_(file_format)
 [imod]: http://bio3d.colorado.edu/imod/
 [wget]: https://en.wikipedia.org/wiki/Wget
-
+[newstack]: http://bio3d.colorado.edu/imod/doc/man/newstack.html
 **createtrainingmrcstack.py IS AN ALPHA IMPLEMENTATION AND MAY NOT WORK**
 
 **createtrainingmrcstack.py** creates an [MRC][mrc] file with help of [IMOD][imod] by extracting random tiles from a 
@@ -37,7 +37,9 @@ wget https://raw.githubusercontent.com/wiki/CRBS/chmutil/images/bubbles_gray.png
 
 ### Example usage no options
 
-The command below assumes the **bubbles_gray.png** was put in the **images/** subdirectory
+The following command will extract 2 random tiles of default size (512x512 pixels) from the **bubbles_gray.png** image under the **./images** directory. Those tiles will then be put into a [MRC][mrc] file using the [IMOD][imod] command [newstack][newstack]
+
+**NOTE:** The command below assumes the **bubbles_gray.png** was put in the **images/** subdirectory
 
 ```Bash
 createtrainingmrcstack.py ./images 2 result.mrc
