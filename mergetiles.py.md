@@ -13,3 +13,9 @@ mergetiles.py <directory containing images> <output image file>
 ```Bash
 mergetiles.py ./imagedir mergedimage.png
 ```
+
+**For help run:**
+
+```Bash
+mergetiles.py --help
+```
