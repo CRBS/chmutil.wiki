@@ -7,3 +7,9 @@
 ```Bash
 mergetiles.py <directory containing images> <output image file>
 ```
+
+**Example usage:**
+
+```Bash
+mergetiles.py ./imagedir mergedimage.png
+```
