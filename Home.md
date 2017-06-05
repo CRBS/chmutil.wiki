@@ -3,7 +3,11 @@
 
 **chmutil** is an set of command line programs to assist in training and running CHM on a large set of input images on HPC resources such as ([Rocce][rocce], and [Comet][comet]).
 
-**Overview of process:**
+**Overview of training CHM:**
+
+ADD picture here
+
+**Overview of running CHM:**
 
 ![chmutil job overview](https://github.com/CRBS/chmutil/blob/master/images/chmutil.png)
 
