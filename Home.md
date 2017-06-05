@@ -12,6 +12,10 @@ ADD picture here
 
 ![chmutil job overview](https://github.com/CRBS/chmutil/blob/master/images/chmutil.png)
 
+```Bash
+createchmjob.py ./images ./labels ./trainedmodel ./run --chmbin /bin/chm.img
+```
+
 CHM requires **TWO** phases of processing. In the **FIRST** phase CHM tasks are run which analyze sets of tiles on the input images. This is done to parallelize the processing
 as well as reduce the memory footprint of CHM which gets huge on
 tiles larger then 1,000x1,000. For example, tiles of 500x500 easily
