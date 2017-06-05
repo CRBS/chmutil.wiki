@@ -2,6 +2,8 @@
 [imod]: http://bio3d.colorado.edu/imod/
 [wget]: https://en.wikipedia.org/wiki/Wget
 [newstack]: http://bio3d.colorado.edu/imod/doc/man/newstack.html
+[ascii]: https://en.wikipedia.org/wiki/ASCII
+
 **createtrainingmrcstack.py IS AN ALPHA IMPLEMENTATION AND MAY NOT WORK**
 
 **createtrainingmrcstack.py** creates an [MRC][mrc] file with help of [IMOD][imod] by extracting random tiles from a 
@@ -105,7 +107,7 @@ In addition, the following files should appear in the current directory:
 
 * **result.mrc** -- Output [IMOD][imod] [MRC][mrc] file with 2 tiles extracted from input image(s).
 
-* **result.mrc.tile.list.config** -- ASCII text configuration file with coordinates containing locations where tiles were extracted from the input image(s).
+* **result.mrc.tile.list.config** -- [ASCII][ascii] text configuration file with coordinates containing locations where tiles were extracted from the input image(s).
 
 Example contents of **result.mrc.tile.list.config**:
 
