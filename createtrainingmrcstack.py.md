@@ -10,7 +10,7 @@ directory of images.
 
 ![Overview of what createtrainingmrcstack.py does](images/createtrainingmrcstackoverview.png)
 
-### NOTE: createtrainingmrcstack.py requires [IMOD][imod] which are used to create the [MRC][mrc] file.
+### NOTE: createtrainingmrcstack.py requires [IMOD][imod] which is used to create the [MRC][mrc] file.
 
 **Basic command:**
 
