@@ -42,7 +42,7 @@ How to download the above image using [wget][wget]:
 wget https://raw.githubusercontent.com/wiki/CRBS/chmutil/images/bubbles_gray.png
 ```
 
-### Example usage no options
+### Example usage with no extra options
 
 The following command will extract 2 random tiles of default size (512x512 pixels) from the **bubbles_gray.png** image under the **./images** directory. Those tiles will then be put into a [MRC][mrc] file using the [IMOD][imod] command [newstack][newstack]
 
