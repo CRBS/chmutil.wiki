@@ -1,7 +1,8 @@
 [comet]: http://www.sdsc.edu/support/user_guides/comet.html
 [rocce]: http://nbcr.ucsd.edu/wiki/index.php/Main_Page
+[chm_singularity]: https://github.com/crbs/chm_singularity
 
-**chmutil** is an set of command line programs to assist in training and running CHM on a large set of input images on HPC resources such as ([Rocce][rocce], and [Comet][comet]).
+**chmutil** is a set of command line tools to assist in training and running a [CHM Singularity Image][chm_singularity] on a large set of input images on HPC resources such as ([Rocce][rocce], and [Comet][comet]).
 
 **Overview of training CHM:**
 
