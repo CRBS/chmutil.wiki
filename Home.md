@@ -38,6 +38,8 @@ are stored in **<jobdir>/chmrun/probmaps** directory.
 
 ##### [createtrainingmrcstack.py](createtrainingmrcstack.py) -- ALPHA implementation and may not work
 
+##### [mergetiles.py](mergetiles.py)
+
 ### Structure of job
 
 ##### [Job file structure](Job-file-structure)
