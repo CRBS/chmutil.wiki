@@ -72,8 +72,8 @@ Structure in a tree view with descriptions of files and directories below:
 
 ##### runjobs.CLUSTER
 
-* CHM submit script file where **CLUSTER** will be set to **gordon, comet, rocce** This file contains necessary flags for submission to the scheduler. 
+* CHM submit script file where **CLUSTER** will be set to **comet, rocce** This file contains necessary flags for submission to the scheduler. 
 
 ##### runmerge.CLUSTER
 
-* Merge submit script file where **CLUSTER** will be set to **gordon, comet, rocce** This file contains necessary flags for submission to the scheduler. 
+* Merge submit script file where **CLUSTER** will be set to **comet, rocce** This file contains necessary flags for submission to the scheduler. 
