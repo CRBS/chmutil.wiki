@@ -13,7 +13,7 @@ ADD picture here
 ![chmutil job overview](https://github.com/CRBS/chmutil/blob/master/images/chmutil.png)
 
 ```Bash
-createchmjob.py ./images ./labels ./trainedmodel ./run --chmbin /bin/chm.img
+createchmjob.py ./images ./labels ./trainedmodel ./run --chmbin /bin/chm.img --cluster rocce
 ```
 
 CHM requires **TWO** phases of processing. In the **FIRST** phase CHM tasks are run which analyze sets of tiles on the input images. This is done to parallelize the processing
