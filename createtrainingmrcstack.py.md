@@ -101,5 +101,30 @@ THIS PROGRAM IS AN ALPHA IMPLEMENTATION AND MAY NOT WORK
      1     36.00    255.00     36.00    255.00     99.82
 ```
 
+In addition, the following files should appear in the current directory:
 
+* **result.mrc** -- Output [IMOD][imod] [MRC][mrc] file with 2 tiles extracted from input image(s).
+
+* **result.mrc.tile.list.config** -- ASCII text configuration file with coordinates containing locations where tiles were extracted from the input image(s).
+
+Example contents of **result.mrc.tile.list.config**:
+
+```Bash
+[DEFAULT]
+imagedir = /foo/example/images
+
+[bubbles_gray.png]
+1 = 649,527,1161,1039
+2 = 222,8,734,520
+```
+
+Run **3dmod** to launch [IMOD][imod] on **result.mrc** to view its contents
+
+```Bash
+3dmod result.mrc
+```
+
+Screenshot of **result.mrc**
+
+![screenshot of result.mrc in imod](images/result1mrc.png)
 
