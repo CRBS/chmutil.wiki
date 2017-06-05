@@ -1,3 +1,5 @@
+[wget]: https://en.wikipedia.org/wiki/Wget
+
 **mergetiles.py** merges images in a directory of **same size** into single image by taking maximum intensity found for each pixel. This tool is more built as an internal tool that is part of the pipeline to run CHM.
 
 ![merge tiles graphic](images/mergetiles.png)
@@ -25,3 +27,23 @@ Example below uses the following two images:
 ![example probability image with data on left side](images/mergetiles1d4.png)
 
 ![example probability image with data on right side](images/mergetiles2d4.png)
+
+How to download the above image using [wget][wget]:
+
+```Bash
+wget https://raw.githubusercontent.com/wiki/CRBS/chmutil/images/mergetiles1d4.png
+wget https://raw.githubusercontent.com/wiki/CRBS/chmutil/images/mergetiles2d4.png
+```
+
+### Example usage with no extra options
+
+The following command will merge the two images under images directory.
+
+**Note:** The command below assumes **mergetiles1d4.png** and **mergetiles2d4.png** were put in **images/** subdirectory.
+
+```Bash
+mergetiles.py ./images mergetilesd4.png
+```
+The above command should generate **mergetilesd4.png** which should look like the following image:
+
+![merged probability image](images/mergetilesd4.png)
