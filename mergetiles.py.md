@@ -19,3 +19,9 @@ mergetiles.py ./imagedir mergedimage.png
 ```Bash
 mergetiles.py --help
 ```
+
+Example below uses the following two images:
+
+![example probability image with data on left side](images/mergetiles1d4.png)
+
+![example probability image with data on right side](images/mergetiles2d4.png)
