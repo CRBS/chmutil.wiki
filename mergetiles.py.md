@@ -1,6 +1,8 @@
 [wget]: https://en.wikipedia.org/wiki/Wget
 
-**mergetiles.py** merges images in a directory of **same size** into single image by taking maximum intensity found for each pixel. This tool is more built as an internal tool that is part of the pipeline to run CHM.
+**mergetiles.py** merges all images in a directory of into single image by taking maximum intensity found for each pixel. This tool is more built as an internal tool that is part of the pipeline to run CHM.
+
+**NOTE:** **mergetiles.py** assumes all images in the directory are the same size.
 
 ![merge tiles graphic](images/mergetiles.png)
 
