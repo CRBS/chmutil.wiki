@@ -1,7 +1,7 @@
 [comet]: http://www.sdsc.edu/support/user_guides/comet.html
 [rocce]: http://nbcr.ucsd.edu/wiki/index.php/Main_Page
 
-**chmutil** is an application that when given a set of images and a trained CHM model, generates a set of jobs to run CHM on the input images. These jobs are suitable to run on HPC resources such as ([Rocce][rocce], and [Comet][comet]).
+**chmutil** is an set of command line programs to assist in training and running CHM on a large set of input images on HPC resources such as ([Rocce][rocce], and [Comet][comet]).
 
 **Overview of process:**
 
