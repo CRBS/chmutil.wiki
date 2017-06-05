@@ -24,8 +24,6 @@ are stored in **<jobdir>/chmrun/probmaps** directory.
 
 ### Installation on clusters
 
-##### [Installing chmutil on Gordon cluster](chmutil-on-gordon-cluster)
-
 ##### [Installing chmutil on Comet cluster](chmutil-on-comet-cluster)
 
 ##### [Installing chmutil on Rocce](chmutil-on-rocce-cluster)
