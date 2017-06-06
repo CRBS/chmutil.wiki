@@ -20,11 +20,9 @@ imagedir = <PATH TO DIRECTORY WHERE IMAGES RESIDE>
 
 * **\<IMAGE FILE NAME\>** and **\<ANOTHER IMAGE FILE NAME\>** are the names of the image files and denote sections in the configuration file. All **\<NUMBER IE \#\>** below pertain to this image. Example: (foo.png)
 
-* **\<LEFT\>,\<UPPER\>,\<RIGHT\>,\<LOWER\>** Coordinates of the tile in the parent image representing a box.
-  * **\<LEFT\>** is the left side **x** pixel coordinate.
-  * **\<UPPER\>** is the upper side **y** pixel coordinate.
-  * **\<RIGHT\>** is the right side **x** pixel coordinate.
-  * **\<LOWER\>** is the bottom side **y** pixel coordinate.
+* **\<LEFT\>,\<UPPER\>,\<RIGHT\>,\<LOWER\>** Pixel coordinates of the tile in the parent image representing a box.
+
+![figure showing how tile box coordinates work](images/tileboxconfig.png)
 
 **Example:**
 
