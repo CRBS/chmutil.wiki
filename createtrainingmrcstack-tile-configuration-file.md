@@ -14,6 +14,9 @@ imagedir = <PATH TO DIRECTORY WHERE IMAGES RESIDE>
 <NUMBER IE 3> = <LEFT>,<UPPER>,<RIGHT>,<LOWER>
 <NUMBER IE 4> = <LEFT>,<UPPER>,<RIGHT>,<LOWER>
 ```
+##### Descriptions of \<BLAH BLAH\> values above:
+
+* **\<PATH TO DIRECTORY WHERE IMAGES RESIDE\>**
 
 **Example:**
 
