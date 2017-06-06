@@ -3,10 +3,12 @@
 [chm_singularity]: https://github.com/crbs/chm_singularity
 [chmutah]: https://www.sci.utah.edu/software/chm.html
 
-**Overview of running CHM:**
+**createchmjob.py** is a tool that makes it easy to process a large stack of images through CHM using HPC resources such as [Comet][comet] and [Rocce][rocce].
+
+**Example usage:**
 
 ```Bash
-createchmjob.py ./images ./labels ./trainedmodel ./run --chmbin /bin/chm.img \
+createchmjob.py ./images ./trainedmodel ./run --chmbin /bin/chm.img \
 --cluster rocce
 ```
 
