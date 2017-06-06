@@ -6,7 +6,7 @@
 
 **Overview of training CHM:**
 
-ADD picture here
+![overview of training chm](images/overviewofchmtrain.png)
 
 **Overview of running CHM:**
 
