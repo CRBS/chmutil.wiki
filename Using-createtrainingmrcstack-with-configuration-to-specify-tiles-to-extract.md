@@ -1,3 +1,7 @@
+[mrc]: https://en.wikipedia.org/wiki/MRC_(file_format)
+[imod]: http://bio3d.colorado.edu/imod/
+[wget]: https://en.wikipedia.org/wiki/Wget
+
 [createtrainingmrcstack.py](createtrainingmrcstack.py) has an option **--useconfig** that allows caller to dictate the location on parent images where to extract tiles. This page contains a tutorial on how to alter a configuration file and use it to select certain tiles.
 
 Example:
