@@ -22,7 +22,7 @@ imagedir = <PATH TO DIRECTORY WHERE IMAGES RESIDE>
 
 * **\<LEFT\>,\<UPPER\>,\<RIGHT\>,\<LOWER\>** Pixel coordinates of the tile in the parent image representing a box.
 
-![figure showing how tile box coordinates work](images/tilconfigbox.png)
+![figure showing how tile box coordinates work](images/tileconfigbox.png)
 
 **Example:**
 
