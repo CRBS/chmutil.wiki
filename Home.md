@@ -21,12 +21,6 @@
 
 ##### [mergetiles.py](mergetiles.py)
 
-### Structure of job
-
-##### [Job file structure](Job-file-structure)
-
-### [Tips and Tricks](tips-and-tricks)
-
 
 
 
