@@ -4,18 +4,15 @@
 
 **chmutil** is a set of command line tools to assist in training and running a [CHM Singularity Image][chm_singularity] on a large set of input images on HPC resources such as ([Rocce][rocce], and [Comet][comet]).
 
-**Overview of training CHM:**
-
-![overview of training chm](wiki/images/overviewofchmtrain.png)
-
 **Overview of running CHM:**
-
-![chmutil job overview](https://github.com/CRBS/chmutil/blob/master/images/chmutil.png)
 
 ```Bash
 createchmjob.py ./images ./labels ./trainedmodel ./run --chmbin /bin/chm.img \
 --cluster rocce
 ```
+
+![chmutil job overview](https://github.com/CRBS/chmutil/blob/master/images/chmutil.png)
+
 
 CHM requires **TWO** phases of processing. In the **FIRST** phase CHM tasks are run which analyze sets of tiles on the input images. This is done to parallelize the processing
 as well as reduce the memory footprint of CHM which gets huge on
