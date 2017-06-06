@@ -20,6 +20,8 @@ Installation on clusters:
 
 ##### [Installing chmutil on Rocce](chmutil-on-rocce-cluster)
 
+### [Tutorials](Tutorials)
+
 ### Commands
 
 ##### [createchmjob.py](createchmjob.py)
