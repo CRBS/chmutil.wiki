@@ -11,8 +11,6 @@ Cartoonish overview of what CHM does:
 
 ### [Installation](Installation)
 
-### [Tutorials](Tutorials)
-
 ### [Commands](Commands)
 
 
