@@ -6,7 +6,7 @@
 
 **Overview of training CHM:**
 
-![overview of training chm](images/overviewofchmtrain.png)
+![overview of training chm](wiki/images/overviewofchmtrain.png)
 
 **Overview of running CHM:**
 
