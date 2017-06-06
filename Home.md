@@ -5,7 +5,14 @@
 
 **chmutil** is a set of command line tools to assist in training and running the supervised learning algoritm [Cascaded Hierarchical Model (CHM)][chmutah] via [CHM Singularity Image][chm_singularity] on a large set of input images on HPC resources such as ([Rocce][rocce], and [Comet][comet]).
 
-### Installation on clusters
+### Installation
+
+Installation on Linux/mac is as easy as running this:
+
+```Bash
+pip install chmutil
+```
+Installation on clusters:
 
 ##### [Installing chmutil on Comet cluster](chmutil-on-comet-cluster)
 
