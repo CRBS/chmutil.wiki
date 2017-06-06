@@ -4,7 +4,7 @@ Format of configuration file. Values in capital letters and in **\<BLAH BLAH\>**
 
 ```Bash
 [DEFAULT]
-imagedir = <PATH TO DIRECTORY WHERE IMAGES RESIDE>
+imagedir = <PATH TO DIRECTORY WHERE IMAGES RESIDE> 
 
 [<IMAGE FILE NAME>]
 <NUMBER IE 1> = <LEFT>,<UPPER>,<RIGHT>,<LOWER>
@@ -16,7 +16,11 @@ imagedir = <PATH TO DIRECTORY WHERE IMAGES RESIDE>
 ```
 ##### Descriptions of \<BLAH BLAH\> values above:
 
-* **\<PATH TO DIRECTORY WHERE IMAGES RESIDE\>**
+* **\<PATH TO DIRECTORY WHERE IMAGES RESIDE\>** -- This is the full path to the directory where the images are located. It is assumed all images are same size. Example: (/tmp/images or /home/bob/images)
+
+* **\<IMAGE FILE NAME\>** and **\<ANOTHER IMAGE FILE NAME\>** are the names of the image files and denote sections in the configuration file. All **\<NUMBER IE \#\>** below pertain to this image. Example: (foo.png)
+
+* **\<LEFT\>,\<UPPER\>,\<RIGHT\>,\<LOWER\>** Coordinates of the tile. 
 
 **Example:**
 
