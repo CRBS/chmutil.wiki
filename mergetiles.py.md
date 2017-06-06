@@ -34,7 +34,7 @@ Example below uses the following two images:
 
 The following command will merge the two images under images directory.
 
-**Note:** If [wget][wget] is not available, **mergetiles1d4.png** and **mergetiles2d4.png** can be manually downloaded and put in **images/** subdirectory.
+**Note:** If [wget][wget] is not available, **mergetiles1d4.png** and **mergetiles2d4.png** can be manually downloaded and put in **images/** subdirectory before invoking **mergetiles.py** line below.
 
 ```Bash
 mkdir images
