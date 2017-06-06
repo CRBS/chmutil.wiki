@@ -107,7 +107,7 @@ In addition, the following files should appear in the current directory:
 
 * **result.mrc** -- Output [IMOD][imod] [MRC][mrc] file with 2 tiles extracted from input image(s).
 
-* **result.mrc.tile.list.config** -- [ASCII][ascii] text configuration file with coordinates containing locations where tiles were extracted from the input image(s).
+* **[result.mrc.tile.list.config](createtrainingmrcstack-tile-configuration-file)** -- [ASCII][ascii] text configuration file with coordinates containing locations where tiles were extracted from the input image(s).
 
 Example contents of **result.mrc.tile.list.config**:
 
