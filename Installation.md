@@ -1,9 +1,10 @@
-Installation on Linux/mac is as easy as running this:
+**Installation on Linux/mac is as easy as running this from a terminal:**
 
 ```Bash
 pip install chmutil
 ```
-Installation on clusters:
+
+**Installation on clusters:**
 
 ##### [Installing chmutil on Comet cluster](chmutil-on-comet-cluster)
 
