@@ -33,4 +33,18 @@ When running **createtrainingmrcstack.py** in default mode, as seen below, the t
 createtrainingmrcstack.py ./images 3 result.mrc
 ```
 
-### Step 3 run createtrainingmrcstack.py with custom configuration
+### Step 4 alter configuration file
+
+Open the **result.mrc.tile.config** in an editor, 
+
+The contents will look similar to the following:
+
+```Bash
+
+```
+
+### Step 4 run createtrainingmrcstack.py with custom configuration
+
+```Bash
+createtrainingmrcstack.py ./images 1 result.mrc --useconfig my.tileconfig
+```
