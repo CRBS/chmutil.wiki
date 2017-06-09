@@ -51,8 +51,14 @@ imagedir = /home/foo/tests/customtile/images
 ```
 
 Lets switch the coordinates of both tiles, edit the file replacing the
-**1 = ** line with **1 = 0,0,512,512** and the **2 = ** line with **2 = 00,400,1112,912**
-like shown below.
+
+**1 = ** line with **1 = 0,0,512,512**
+
+and the 
+
+**2 = ** line with **2 = 600,400,1112,912** 
+
+like shown below:
 
 ```Bash
 [DEFAULT]
