@@ -7,13 +7,30 @@
 Example:
 
 ```Bash
-createtrainingmrcstack.py ./images 1 result.mrc --useconfig tileconfig.config
+createtrainingmrcstack.py ./images 3 result.mrc --useconfig tileconfig.config
 ```
+
+Image to use:
+
+![image of bubbles against backdrop of sky](images/bubbles_gray.png)
 
 ### Step 1 Download data
 
-In this step we download an image file and a configuration file
+In this step we download an image file
 
-### Step 2 alter configuration
+```Bash
+mkdir images
+cd images
+wget https://raw.githubusercontent.com/wiki/CRBS/chmutil/images/bubbles_gray.png
+cd ..
+```
+
+### Step 2 Generate configuration file
+
+When running **createtrainingmrcstack.py** in default mode, as seen below, the tool randomly picks tiles and outputs an [MRC][mrc] file and a tile configuration file. In the case below they will be named **result.mrc** and **result.mrc.tile.list.config**
+
+```Bash
+createtrainingmrcstack.py ./images 3 result.mrc
+```
 
 ### Step 3 run createtrainingmrcstack.py with custom configuration
