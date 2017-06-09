@@ -39,9 +39,30 @@ Open the **result.mrc.tile.config** in an editor,
 
 The contents will look similar to the following:
 
-```Bash
+**NOTE:** The **imagedir** path will be different. 
 
+```Bash
+[DEFAULT]
+imagedir = /home/foo/tests/customtile/images
+
+[bubbles_gray.png]
+1 = 44,435,556,947
+2 = 911,339,1423,851
 ```
+
+Lets switch the coordinates of both tiles, edit the file so it looks like this
+
+```Bash
+[DEFAULT]
+imagedir = /home/foo/tests/customtile/images
+
+[bubbles_gray.png]
+1 = 0,0,512,512
+2 = 600,400,1112,912
+```
+
+Save the above file as **my.tileconfig**
+
 
 ### Step 4 run createtrainingmrcstack.py with custom configuration
 
