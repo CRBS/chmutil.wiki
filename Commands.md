@@ -8,7 +8,7 @@
 * Overlays probability map image on top of image.
 
 ##### [createtrainingmrcstack.py](createtrainingmrcstack.py) 
-* Creates training dataset. ALPHA implementation and may not work.
+* Creates training dataset. ALPHA implementation and probably has bugs.
 
 ##### [mergetiles.py](mergetiles.py) 
 * More of an internal tool that merges all images in a directory into one image.
