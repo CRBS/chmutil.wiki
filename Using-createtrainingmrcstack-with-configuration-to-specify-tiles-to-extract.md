@@ -77,3 +77,15 @@ Save the above file as **my.tileconfig**
 ```Bash
 createtrainingmrcstack.py ./images 1 result.mrc --useconfig my.tileconfig
 ```
+
+### Step 5 check results
+
+Run [3dmod][imod] on **result.mrc** with command below and the tool should show the 2 tiles as seen in screenshot below:
+
+```Bash 
+3dmod result.mrc
+```
+
+![3dmod of bubbles tile 1](images/tconfigb1.png)
+
+![3dmod of bubbles tile 2](images/tconfigb2.png)
