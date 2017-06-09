@@ -7,7 +7,7 @@
 Example:
 
 ```Bash
-createtrainingmrcstack.py ./images 3 result.mrc --useconfig tileconfig.config
+createtrainingmrcstack.py ./images 2 result.mrc --useconfig tileconfig.config
 ```
 
 Image to use:
@@ -30,7 +30,7 @@ cd ..
 When running **createtrainingmrcstack.py** in default mode, as seen below, the tool randomly picks tiles and outputs an [MRC][mrc] file and a tile configuration file. In the case below they will be named **result.mrc** and **result.mrc.tile.list.config**
 
 ```Bash
-createtrainingmrcstack.py ./images 3 result.mrc
+createtrainingmrcstack.py ./images 2 result.mrc
 ```
 
 ### Step 4 alter configuration file
