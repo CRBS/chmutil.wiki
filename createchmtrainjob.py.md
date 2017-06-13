@@ -2,6 +2,7 @@
 [comet]: http://www.sdsc.edu/support/user_guides/comet.html
 [rocce]: http://nbcr.ucsd.edu/wiki/index.php/Main_Page
 [ssh]: https://en.wikipedia.org/wiki/Secure_Shell
+[matlab]: https://www.mathworks.com/
 
 **createchmtrainjob.py** is a tool that creates a script to run [CHM][chm_singularity] train job on a compute cluster such as [Comet][comet] and [Rocce][rocce]. 
 
@@ -16,7 +17,7 @@ createchmtrainjob.py ./images ./labels ./run --chmbin /bin/chm.img \
 
 ## Example usage on Rocce
 
-The instructions below use a training dataset that is downloaded in **Step 2** and look like the images in the figure above. 
+This example takes a training dataset that is downloaded in **Step 2** and look like the images in the figure above and runs CHM Train to generated what is known as a **trained model.** A **trained model** is simply a directory containing some [Matlab][matlab] files.
 
 
 #### Step 1 connect to Rocce
