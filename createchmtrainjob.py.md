@@ -23,7 +23,7 @@ Open a terminal and connect to rocce via [ssh][ssh]. Replace **\<USER\>** with y
 ssh <USER>@rocce.ucsd.edu
 ```
 
-#### Step 1 Download training data
+#### Step 2 Download training data
 
 Replace **\<USER\>** with your **username**
 
@@ -52,4 +52,10 @@ tree
     `-- x.001.png
 ```
 
-####
+#### Step 3 Run createchmtrainjob.py to create chm train job script
+
+```Bash
+createchmtrainjob.py ./images ./labels ./run \
+--chmbin <path to chm singularity image> \
+--cluster rocce
+```
