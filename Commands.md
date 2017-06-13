@@ -1,5 +1,9 @@
 ##### [createchmjob.py](createchmjob.py) 
-* Creates CHM job that can be run on HPC resources
+* Creates CHM job that can be run on HPC resources.
+
+##### [createchmtrainjob.py](createchmtrainjob.py)
+
+* Creates CHM train job that can be run on HPC resources.
 
 ##### [createchmimage.py](createchmimage.py) 
 * Converts image to format suitable for CHM.
