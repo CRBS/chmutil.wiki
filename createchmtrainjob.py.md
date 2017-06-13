@@ -33,8 +33,7 @@ mkdir -p testtrain/images testtrain/labels
 cd testtrain/images
 wget https://raw.githubusercontent.com/wiki/CRBS/chmutil/images/traindata/images/x.000.png
 wget https://raw.githubusercontent.com/wiki/CRBS/chmutil/images/traindata/images/x.001.png
-cd ..
-mkdir labels
+cd ../labels
 wget https://raw.githubusercontent.com/wiki/CRBS/chmutil/images/traindata/labels/x.000.png
 wget https://raw.githubusercontent.com/wiki/CRBS/chmutil/images/traindata/labels/x.001.png
 cd ..
