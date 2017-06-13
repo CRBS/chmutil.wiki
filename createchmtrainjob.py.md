@@ -42,7 +42,7 @@ cd ..
 If above is sucessful, running **tree** command as seen below should output the following:
 
 ```Bash
- tree
+tree
 .
 |-- images
 |   |-- x.000.png
