@@ -138,3 +138,13 @@ Generating outputs ... stage 2 level 0
 	Exit status: 0
 chm_s22.img exited with code: 0
 ```
+
+If command ran successfully the trained model will be in **model/** directory
+
+```Bash
+ls
+```
+
+```Bash
+model  Outputs_v2.mat  readme.txt  runtrain.rocce  stdout  tmp
+```
