@@ -60,3 +60,11 @@ createchmtrainjob.py ./images ./labels ./run \
 --chmbin <path to chm singularity image> \
 --cluster rocce --maxmem 40 
 ```
+If above command works then text similar to the following will be displayed:
+
+```Bash
+To submit run: cd /data/<USER>/testtrain/run; qsub /data/<USER>/testtrain/run/runtrain.rocce
+```
+Replace **\<USER\>** with your **username**
+
+
