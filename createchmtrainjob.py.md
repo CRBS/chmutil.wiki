@@ -25,4 +25,7 @@ ssh <USER>@rocce.ucsd.edu
 
 #### Step 1 Download training data
 
+```Bash
+wget 
+
 ####
