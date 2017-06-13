@@ -39,4 +39,17 @@ wget https://raw.githubusercontent.com/wiki/CRBS/chmutil/images/traindata/labels
 cd ..
 ```
 
+If above is sucessful, running **tree** command as seen below should output the following:
+
+```Bash
+ tree
+.
+|-- images
+|   |-- x.000.png
+|   `-- x.001.png
+`-- labels
+    |-- x.000.png
+    `-- x.001.png
+```
+
 ####
