@@ -16,6 +16,11 @@ createchmtrainjob.py ./images ./labels ./run --chmbin /bin/chm.img \
 
 ## Example usage on Rocce
 
+The instructions below take a two image training dataset and run CHM train:
+
+![bubbles train image 1](images/traindata/images/x.000.png) ![bubbles train image 2](images/traindata/images/x.000.png)
+
+
 #### Step 1 connect to Rocce
 
 Open a terminal and connect to rocce via [ssh][ssh]. Replace **\<USER\>** with your **username**
