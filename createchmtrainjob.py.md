@@ -16,7 +16,7 @@ createchmtrainjob.py ./images ./labels ./run --chmbin /bin/chm.img \
 
 ## Example usage on Rocce
 
-The instructions below take a two image training dataset (base images overlayed with training labels colored in magenta):
+The instructions below take a two image training dataset (512x512 pixel base images overlaid with training labels colored in magenta):
 
 ![bubbles train image 1](images/traindata/overlay/x.000.png) 
 ![bubbles train image 2](images/traindata/overlay/x.001.png)
@@ -46,7 +46,7 @@ wget https://raw.githubusercontent.com/wiki/CRBS/chmutil/images/traindata/labels
 cd ..
 ```
 
-If above is sucessful, running **tree** command as seen below should output the following:
+If above is successful, running **tree** command as seen below should output the following:
 
 ```Bash
 tree
@@ -73,7 +73,9 @@ To submit run: cd /data/<USER>/testtrain/run; qsub /data/<USER>/testtrain/run/ru
 ```
 In output above **\<USER\>** would be set to your **username**
 
-#### Step 4 Check and wait for job completion
+#### Step 4 Check and wait for job completion (takes ~6 hours to run)
+
+**NOTE:** This 2 image training dataset takes roughly **6** hours to run on [Rocce][rocce]
 
 To see if job has finished run:
 
