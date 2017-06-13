@@ -16,7 +16,7 @@ createchmtrainjob.py ./images ./labels ./run --chmbin /bin/chm.img \
 
 ## Example usage on Rocce
 
-The instructions below take a two image training dataset (4 images 512x512 pixels total):
+The instructions below use a training dataset that is downloaded in **Step 2** and look like the images in the figure above. 
 
 
 #### Step 1 connect to Rocce
