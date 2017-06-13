@@ -58,5 +58,5 @@ tree
 ```Bash
 createchmtrainjob.py ./images ./labels ./run \
 --chmbin <path to chm singularity image> \
---cluster rocce
+--cluster rocce --maxmem 40 
 ```
