@@ -25,7 +25,19 @@ ssh <USER>@rocce.ucsd.edu
 
 #### Step 1 Download training data
 
+Replace **\<USER\>** with your **username**
+
 ```Bash
-wget 
+cd /data/<USER>
+mkdir images labels
+cd images
+wget https://raw.githubusercontent.com/wiki/CRBS/chmutil/images/traindata/images/x.000.png
+wget https://raw.githubusercontent.com/wiki/CRBS/chmutil/images/traindata/images/x.001.png
+cd ..
+mkdir labels
+wget https://raw.githubusercontent.com/wiki/CRBS/chmutil/images/traindata/labels/x.000.png
+wget https://raw.githubusercontent.com/wiki/CRBS/chmutil/images/traindata/labels/x.001.png
+cd ..
+```
 
 ####
