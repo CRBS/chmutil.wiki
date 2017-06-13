@@ -65,6 +65,6 @@ If above command works then text similar to the following will be displayed:
 ```Bash
 To submit run: cd /data/<USER>/testtrain/run; qsub /data/<USER>/testtrain/run/runtrain.rocce
 ```
-Replace **\<USER\>** with your **username**
+In output above **\<USER\>** would be set to your **username**
 
 
