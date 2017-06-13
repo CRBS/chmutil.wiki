@@ -8,7 +8,7 @@ This page describes steps to setup chmutil on rocce cluster. It is assumed the r
 
 **chmutil** is built to be installed via **pip**. Unfortunately this is not setup on **rocce** so to get around it we will use [Miniconda][miniconda]
 
-### [**Click here for Miniconda installation instructions**](Installing-Miniconda-on-rocce)
+#### [**Click here for Miniconda installation instructions**](Installing-Miniconda-on-rocce)
 
 ### Step 2) Install [chmutil][chmutil]
 
