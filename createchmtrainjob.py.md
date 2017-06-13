@@ -29,8 +29,8 @@ Replace **\<USER\>** with your **username**
 
 ```Bash
 cd /data/<USER>
-mkdir images labels
-cd images
+mkdir -p testtrain/images testtrain/labels
+cd testtrain/images
 wget https://raw.githubusercontent.com/wiki/CRBS/chmutil/images/traindata/images/x.000.png
 wget https://raw.githubusercontent.com/wiki/CRBS/chmutil/images/traindata/images/x.001.png
 cd ..
