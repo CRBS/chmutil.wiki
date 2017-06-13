@@ -16,10 +16,7 @@ createchmtrainjob.py ./images ./labels ./run --chmbin /bin/chm.img \
 
 ## Example usage on Rocce
 
-The instructions below take a two image training dataset (512x512 pixel base images overlaid with training labels colored in magenta):
-
-![bubbles train image 1](images/traindata/overlay/x.000.png) 
-![bubbles train image 2](images/traindata/overlay/x.001.png)
+The instructions below take a two image training dataset (4 images 512x512 pixels total):
 
 
 #### Step 1 connect to Rocce
