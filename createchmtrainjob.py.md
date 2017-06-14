@@ -62,7 +62,8 @@ tree
 ```Bash
 createchmtrainjob.py ./images ./labels ./run \
 --chmbin <path to chm singularity image> \
---cluster rocce --maxmem 40 
+--cluster rocce --maxmem 40 --stage 2 \
+--level 1
 ```
 If above command works then text similar to the following will be displayed:
 
