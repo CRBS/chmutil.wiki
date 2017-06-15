@@ -89,6 +89,9 @@ tree
 
 #### Step 3 Run createchmjob.py to create job
 
+In this step we run **createchmjob.py** that creates a set of files and directories under the directory in the 3rd argument of the command (in this case **./chmrun**) that will run the [CHM][chm_singularity] job. An explanation of the files and directories created can be found [here](Job-file-structure)
+
+
 ```Bash
 cd /data/<USER>/testchm
 createchmjob.py ./images/ ./model ./chmrun \
