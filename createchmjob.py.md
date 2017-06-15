@@ -59,5 +59,29 @@ wget https://raw.githubusercontent.com/wiki/CRBS/chmutil/images/bubbles_gray.png
 cd ..
 ```
 
+If above is successful, running **tree** command should output the following:
+
+```Bash
+tree
+
+.
+|-- images
+|   `-- bubbles_gray.png
+|-- model
+|   |-- MODEL_level0_stage1.mat
+|   |-- MODEL_level0_stage2.mat
+|   |-- MODEL_level1_stage1.mat
+|   |-- output_level0_stage1
+|   |   |-- x.000.mat
+|   |   `-- x.001.mat
+|   |-- output_level0_stage2
+|   |   |-- x.000.mat
+|   |   `-- x.001.mat
+|   |-- output_level1_stage1
+|   |   |-- x.000.mat
+|   |   `-- x.001.mat
+|   `-- param.mat
+`-- model.tar.gz
+```
 
 #### Step 3 Download image
