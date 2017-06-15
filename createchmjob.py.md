@@ -56,7 +56,9 @@ wget https://raw.githubusercontent.com/wiki/CRBS/chmutil/data/model.tar.gz
 tar -zxf model.tar.gz
 cd images
 wget https://raw.githubusercontent.com/wiki/CRBS/chmutil/images/bubbles_gray.png
+wget https://raw.githubusercontent.com/wiki/CRBS/chmutil/images/bubbles_gray2.png
 cd ..
+
 ```
 
 If above is successful, running **tree** command should output the following:
@@ -66,7 +68,8 @@ tree
 
 .
 |-- images
-|   `-- bubbles_gray.png
+|   |-- bubbles_gray.png
+|   `-- bubbles_gray2.png
 |-- model
 |   |-- MODEL_level0_stage1.mat
 |   |-- MODEL_level0_stage2.mat
