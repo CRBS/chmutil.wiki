@@ -89,6 +89,19 @@ tree
 
 #### Step 3 Run createchmjob.py to create job
 
+```Bash
+cd /data/<USER>/testchm
+createchmjob.py ./images/ ./model ./chmrun \
+ --chmbin <path to chm singularity image> \
+ --disablechmhisteq --cluster rocce
+```
+
+Should output something similar to the following:
+
+```Bash
+Run this to submit job
+/home/<USER>/miniconda2/bin/checkchmjob.py "/data/<USER>/testchm/chmrun" --submit
+```
 
 #### Step 4 Run checkchmjob.py to create configuration to run phase one of job
 
