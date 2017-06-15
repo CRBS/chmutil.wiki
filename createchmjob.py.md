@@ -105,10 +105,67 @@ Run this to submit job
 
 #### Step 4 Run checkchmjob.py to create configuration to run phase one of job
 
+Let's do what the output says just run the above command:
+
+```Bash
+/home/<USER>/miniconda2/bin/checkchmjob.py "/data/<USER>/testchm/chmrun" --submit
+```
+
+Should output something similar to the following:
+
+```Bash
+Analyzing job. This may take a minute...
+
+chmutil version: 0.7.0
+Tiles: 512x512 with 0x0 overlap
+Disable histogram equalization in CHM: True
+Tasks: 50 tiles per task, 1 tasks(s) per node
+Trained CHM model: /data/<USER>/testchm/model
+CHM binary: /data/<USER>/chm_s22.img
+
+CHM tasks: 0% complete (0 of 1 completed)
+Merge tasks: 0% complete (0 of 1 completed)
+
+Run this:
+
+ cd "/data/<USER>/testchm/chmrun";qsub -t 1-1 runjobs.rocce
+```
+
 #### Step 5 Submit job to cluster
+
+Run the command from the previous step:
+
+```Bash
+cd "/data/<USER>/testchm/chmrun";qsub -t 1-1 runjobs.rocce
+```
+
+Should output something similar to the following:
+
+```Bash
+Your job-array 12725.1-2:1 ("chmjob") has been submitted
+```
 
 
 #### Step 6 Check and wait for job completion (takes ~X to run)
+
+Check for job to complete by invoking **qstat** and verifying all jobs with id from line above (12725 in above case) are no longer listed or have state 'c' for complete
+
+Example:
+
+```Bash
+qstat
+```
+
+Should output something similar to the following:
+
+```Bash
+job-ID  prior   name       user         state submit/start at     queue                          slots ja-task-ID 
+-----------------------------------------------------------------------------------------------------------------
+  12725 0.50500 chmjob     churas       r     06/15/2017 15:35:36 all.q@compute-0-7.local            1 1
+  12725 0.50500 chmjob     churas       r     06/15/2017 15:35:36 all.q@compute-0-3.local            1 2
+```
+
+
 
 
 #### Step 7 Run checkchmjob.py to check and create configuration to run phase two of job
