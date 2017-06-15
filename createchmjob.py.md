@@ -2,6 +2,8 @@
 [rocce]: http://nbcr.ucsd.edu/wiki/index.php/Main_Page
 [chm_singularity]: https://github.com/crbs/chm_singularity
 [chmutah]: https://www.sci.utah.edu/software/chm.html
+[ssh]: https://en.wikipedia.org/wiki/Secure_Shell
+[matlab]: https://www.mathworks.com/
 
 **createchmjob.py** is a tool that makes it easy to process a large stack of images through CHM using HPC resources such as [Comet][comet] and [Rocce][rocce].
 
@@ -31,3 +33,20 @@ feature trained for in the trained model. The probability maps
 are stored in **<jobdir>/chmrun/probmaps** directory.
 
 ##### [Job file structure](Job-file-structure)
+
+## Example usage on Rocce
+
+This example runs [CHM][chm_singularity] on [Rocce][rocce] using a pre-trained model.
+
+#### Step 1 connect to Rocce
+
+Open a terminal and connect to rocce via [ssh][ssh]. Replace **\<USER\>** with your **username**
+
+```Bash
+ssh <USER>@rocce.ucsd.edu
+```
+
+#### Step 2 Download trained model
+
+
+#### Step 3 Download image
