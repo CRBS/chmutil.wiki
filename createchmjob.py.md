@@ -48,5 +48,16 @@ ssh <USER>@rocce.ucsd.edu
 
 #### Step 2 Download trained model
 
+```Bash
+cd /data/<USER>
+mkdir -p testchm/images
+cd testchm
+wget https://raw.githubusercontent.com/wiki/CRBS/chmutil/data/model.tar.gz
+tar -zxf model.tar.gz
+cd images
+wget https://raw.githubusercontent.com/wiki/CRBS/chmutil/images/bubbles_gray.png
+cd ..
+```
+
 
 #### Step 3 Download image
