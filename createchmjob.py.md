@@ -46,7 +46,7 @@ Open a terminal and connect to rocce via [ssh][ssh]. Replace **\<USER\>** with y
 ssh <USER>@rocce.ucsd.edu
 ```
 
-#### Step 2 Download trained model
+#### Step 2 Download trained model and image
 
 ```Bash
 cd /data/<USER>
@@ -84,4 +84,21 @@ tree
 `-- model.tar.gz
 ```
 
-#### Step 3 Download image
+#### Step 3 Run createchmjob.py to create job
+
+
+#### Step 4 Run checkchmjob.py to create configuration to run phase one of job
+
+#### Step 5 Submit job to cluster
+
+
+#### Step 6 Check and wait for job completion (takes ~X to run)
+
+
+#### Step 7 Run checkchmjob.py to check and create configuration to run phase two of job
+
+
+#### Step 8 Check and wait for job completion (takes ~X to run)
+
+
+#### Step 9 View results
