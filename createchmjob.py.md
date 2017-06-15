@@ -168,7 +168,7 @@ job-ID  prior   name       user         state submit/start at     queue         
   12725 0.50500 chmjob     churas       r     06/15/2017 15:35:36 all.q@compute-0-3.local            1 2
 ```
 
-If jobs are done then output will be:
+If jobs are **done** then output will be a blank line:
 
 ```Bash
 
