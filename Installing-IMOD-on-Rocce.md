@@ -9,9 +9,9 @@ To install on [Rocce][rocce] run these commands:
 ```Bash
 wget http://bio3d.colorado.edu/imod/AMD64-RHEL5/imod_4.9.3_RHEL5-64_CUDA3.0.sh
 chmod a+x imod_4.9.3_RHEL5-64_CUDA3.0.sh
-mkdir ~/bin
-./imod_4.9.3_RHEL5-64_CUDA3.0.sh -dir ~/bin/imod -skip
-echo ". /home/$USER/bin/imod/IMOD-linux.sh" >> ~/.bash_profile
+mkdir -p ~/bin/imod
+./imod_4.9.3_RHEL5-64_CUDA3.0.sh -dir ~/bin/imod -skip -yes
+echo ". /home/$USER/bin/imod/IMOD/IMOD-linux.sh" >> ~/.bash_profile
 ```
 After finish logout and log back into [Rocce][rocce] and running this command should output like the following:
 
