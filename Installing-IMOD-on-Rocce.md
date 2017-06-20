@@ -1,4 +1,6 @@
 [imod]: http://bio3d.colorado.edu/imod/download.html
+[rocce]: http://nbcr.ucsd.edu/wiki/index.php/Computing_Resources_Available_to_Collaborators
+
 
 Download [IMOD][imod] from: http://bio3d.colorado.edu/imod
 
