@@ -119,19 +119,19 @@ Should output something similar to the following:
 ```Bash
 Analyzing job. This may take a minute...
 
-chmutil version: 0.7.0
+chmutil version: 0.8.0
 Tiles: 512x512 with 0x0 overlap
 Disable histogram equalization in CHM: True
 Tasks: 50 tiles per task, 1 tasks(s) per node
 Trained CHM model: /data/<USER>/testchm/model
 CHM binary: /data/<USER>/chm_s22.img
 
-CHM tasks: 0% complete (0 of 1 completed)
-Merge tasks: 0% complete (0 of 1 completed)
+CHM tasks: 0% complete (0 of 2 completed)
+Merge tasks: 0% complete (0 of 2 completed)
 
 Run this:
 
- cd "/data/<USER>/testchm/chmrun";qsub -t 1-1 runjobs.rocce
+ cd "/data/<USER>/testchm/chmrun";qsub -t 1-2 runjobs.rocce
 ```
 
 #### Step 5 Submit job to cluster
@@ -139,7 +139,7 @@ Run this:
 Run the command from the previous step:
 
 ```Bash
-cd "/data/<USER>/testchm/chmrun";qsub -t 1-1 runjobs.rocce
+cd "/data/<USER>/testchm/chmrun";qsub -t 1-2 runjobs.rocce
 ```
 
 Should output something similar to the following:
@@ -173,9 +173,6 @@ If jobs are **done** then output will be a blank line:
 ```Bash
 
 ```
-
-
-
 
 #### Step 7 Run checkchmjob.py to check and create configuration to run phase two of job
 
