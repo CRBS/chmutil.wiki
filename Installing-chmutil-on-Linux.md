@@ -1,4 +1,3 @@
-There are multiple ways to install **chmutil** via the [pip](pip) command. 
 
 #### Open a terminal and install via one of the ways below
 
