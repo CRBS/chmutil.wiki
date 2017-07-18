@@ -1,9 +1,10 @@
-[pip]: https://pypi.python.org/pypi/pip
 [six]: https://pypi.python.org/pypi/six
+[python]: https://www.python.org/
+[pip]: https://packaging.python.org/tutorials/installing-packages/#install-pip-setuptools-and-wheel
 
-There are multiple ways to install **chmutil** via the [pip][pip] command. **Options 1 and 2** install **chmutil** into the main Python installation. **Option 3** installs **chmutil** into directories under the current user's home directory.
+The instructions below assume [Python][python] and [pip][pip] are installed. 
 
-**Open a terminal and choose one of the install options below:**
+#### Open a terminal and run the following command
 
 ```Bash
 sudo pip install chmutil
