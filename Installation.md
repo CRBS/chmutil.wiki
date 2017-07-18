@@ -1,8 +1,10 @@
+### Installation on local machine
+
 ##### [Installing chmutil on Linux](installing-chmutil-on-linux)
 
 ##### [Installing chmutil on Mac](installing-chmutil-on-mac)
 
-## Installation on clusters
+### Installation on clusters
 
 ##### [Installing chmutil on Comet cluster](chmutil-on-comet-cluster)
 
