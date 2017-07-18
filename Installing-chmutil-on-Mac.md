@@ -39,4 +39,6 @@ tar -zxf six-1.10.0.tar.gz
 cd six-1.10.0
 sudo python setup.py install
 ```
+Other solutions to this issue can also be found here:
+https://stackoverflow.com/questions/29485741/unable-to-upgrade-python-six-package-in-mac-osx-10-10-2
 
