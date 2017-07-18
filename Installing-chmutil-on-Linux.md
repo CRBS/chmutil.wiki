@@ -17,4 +17,8 @@ pip install chmutil
 ```Bash
 pip install --user chmutil
 ```
-If this option is used then the following must be added to 
+If this option is used then the following must be added to the user's path:
+
+```Bash
+~/.local/bin
+```
