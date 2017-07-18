@@ -1,12 +1,14 @@
 There are multiple ways to install **chmutil** via the [pip](pip) command. **Options 1 and 2** install **chmutil** into the main Python installation. **Option 3** installs **chmutil** into directories under the current user's home directory.
 
+**Open a terminal and choose one of the install options below:**
+
 #### Option 1) Installation as **root**
 
 ```Bash
 pip install chmutil
 ```
 
-#### Option 2) Installation via **sudo**
+#### Option 2) Installation as **root** via **sudo**
 
 ```Bash
 pip install chmutil
