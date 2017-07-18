@@ -9,16 +9,6 @@ There are multiple ways to install **chmutil** via the [pip][pip] command. **Opt
 sudo pip install chmutil
 ```
 
-#### Option 3) Installation without super user access
-
-```Bash
-pip install --user chmutil
-```
-If this option is used then the following must be added to the user's path:
-
-```Bash
-~/.local/bin
-```
 
 #### NOTE:
 If installation fails with error about upgrading/installing the [six][six] package one can get around this by directly installing the six package as shown below and then running one of the options above.
