@@ -33,7 +33,7 @@ ssh <USER>@rocce.ucsd.edu
 Replace **\<USER\>** with your **username**
 
 ```Bash
-cd /data/<USER>
+cd /data/scratch/<USER>
 mkdir -p testtrain/images testtrain/labels
 cd testtrain/images
 wget https://raw.githubusercontent.com/wiki/CRBS/chmutil/images/traindata/images/x.000.png
@@ -68,7 +68,7 @@ createchmtrainjob.py ./images ./labels ./run \
 If above command works then text similar to the following will be displayed:
 
 ```Bash
-To submit run: cd /data/<USER>/testtrain/run; qsub /data/<USER>/testtrain/run/runtrain.rocce
+To submit run: cd /data/scratch/<USER>/testtrain/run; qsub /data/scratch/<USER>/testtrain/run/runtrain.rocce
 ```
 In output above **\<USER\>** would be set to your **username**
 
@@ -114,7 +114,7 @@ Epoch No. 4 ... error = 0.048393
 .
 .
 Generating outputs ... stage 2 level 0 
-	Command being timed: "/data/<USER>/chm_s22.img train /data/<USER>/testtrain/images /data/<USER>/testtrain/labels -S 2 -L 2 -m /data/<USER>/testtrain/tmp"
+	Command being timed: "/data/scratch/<USER>/chm_s22.img train /data/scratch/<USER>/testtrain/images /data/scratch/<USER>/testtrain/labels -S 2 -L 2 -m /data/<USER>/testtrain/tmp"
 	User time (seconds): 20301.93
 	System time (seconds): 29.93
 	Percent of CPU this job got: 99%
