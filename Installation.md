@@ -1,8 +1,4 @@
-**Installation on Linux is as easy as running this from a terminal as superuser or by prefixing sudo:**
-
-```Bash
-pip install chmutil
-```
+##### [Instaling chmutil on Linux](installing-chmutil-on-linux)
 
 **For installation on Mac
 
