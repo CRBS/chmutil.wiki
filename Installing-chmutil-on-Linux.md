@@ -1,3 +1,4 @@
+The instructions below assume [Python][python] and [pip][pip] are installed. 
 
 #### Open a terminal and install via one of the ways below
 
