@@ -4,14 +4,18 @@ There are multiple ways to install **chmutil** via the [pip](pip) command. **Opt
 
 #### Option 1) Installation as **root**
 
+This option requires the terminal to be logged in as **root** user.
+
 ```Bash
 pip install chmutil
 ```
 
 #### Option 2) Installation as **root** via **sudo**
 
+This option requires the user to have **sudo** rights to become the **root** user.
+ 
 ```Bash
-pip install chmutil
+sudo pip install chmutil
 ```
 
 #### Option 3) Installation without super user access
