@@ -1,3 +1,6 @@
+[python]: https://www.python.org/
+[pip]: https://packaging.python.org/tutorials/installing-packages/#install-pip-setuptools-and-wheel
+
 The instructions below assume [Python][python] and [pip][pip] are installed. 
 
 #### Open a terminal and install via one of the ways below
