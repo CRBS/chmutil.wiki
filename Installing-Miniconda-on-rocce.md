@@ -18,7 +18,7 @@ Copy the text below and paste it into terminal connected to Rocce to download Mi
 wget https://repo.continuum.io/miniconda/Miniconda2-latest-Linux-x86_64.sh
 bash Miniconda2-latest-Linux-x86_64.sh
 ```
-Note: The above command will ask you to review a license. Be sure to type **yes** when prompted. Also leave installation path to default location.
+Note: The above command will ask you to review a license. Be sure to type **yes** when prompted. You will be prompted 2 more times about install location and updating your environment, just hit enter to use the default values.
 
 ## Step 3 Update path to include [Miniconda][conda] install
 
