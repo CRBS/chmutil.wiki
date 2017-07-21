@@ -1,4 +1,3 @@
-[conda]: http://conda.pydata.org
 [rocce]: http://nbcr.ucsd.edu/wiki/index.php/Computing_Resources_Available_to_Collaborators
 
 chmutil requires Python 2.6/2.7/3 with **pip**. On [Rocce][rocce] python exists, but **pip** is missing. To get around this one can install [Conda][conda] or in the instructions below [Miniconda][conda] which is a stripped down version of Python with **pip** 
@@ -9,9 +8,11 @@ chmutil requires Python 2.6/2.7/3 with **pip**. On [Rocce][rocce] python exists,
 ssh <user yourname>@rocce.ucsd.edu
 ```
 
-## Step 2 Download [Miniconda][conda] and make script executable
+## Step 2 Download Miniconda and make script executable
 
 **NOTE:** To verify a valid package one can check the md5sum of the downloaded file with md5sum here: https://repo.continuum.io/miniconda/
+
+Run this command on Rocce to download the package with the **wget** command:
 
 ```Bash
 wget https://repo.continuum.io/miniconda/Miniconda2-latest-Linux-x86_64.sh
