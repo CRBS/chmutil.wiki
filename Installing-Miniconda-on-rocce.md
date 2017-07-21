@@ -3,7 +3,7 @@
 
 chmutil requires Python 2.6/2.7/3 with **pip**. On [Rocce][rocce] python exists, but **pip** is missing. To get around this one can install [Conda][conda] or in the instructions below [Miniconda][conda] which is a stripped down version of Python with **pip** 
 
-## Step 1 Log into [Rocce][rocce]
+## Step 1 Log into [Rocce][rocce] if not already connected.
 
 ```Bash
 ssh <user yourname>@rocce.ucsd.edu
