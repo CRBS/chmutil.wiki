@@ -12,14 +12,17 @@ ssh <user yourname>@rocce.ucsd.edu
 
 **NOTE:** To verify a valid package one can check the md5sum of the downloaded file with md5sum here: https://repo.continuum.io/miniconda/
 
-Run this command on Rocce to download the package with the **wget** command:
+Copy the text below and paste it into terminal connected to Rocce to download Miniconda and install it.
 
 ```Bash
 wget https://repo.continuum.io/miniconda/Miniconda2-latest-Linux-x86_64.sh
 bash Miniconda2-latest-Linux-x86_64.sh
 ```
+Note: The above command will ask you to review a license. Be sure to type **yes** when prompted. Also leave installation path to default location.
 
 ## Step 3 Update path to include [Miniconda][conda] install
+
+Copy the text below and paste it into terminal connected to Rocce to update environment to include Miniconda in your path.
 
 ```Bash
 echo 'export PATH="$HOME/miniconda2/bin:$HOME/.local/bin:$PATH"' >> ~/.bash_profile
