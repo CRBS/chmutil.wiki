@@ -23,7 +23,7 @@ bash Miniconda2-latest-Linux-x86_64.sh
 
 * You will be prompted 2 more times about install location and updating your environment, just hit enter to use the default values.
 
-## Step 3 Update path to include [Miniconda][conda] install
+## Step 3 Update path to include Miniconda install
 
 Copy the text below and paste it into terminal connected to Rocce to update environment to include Miniconda in your path.
 
