@@ -1,3 +1,4 @@
+[conda]: https://conda.io/miniconda.html
 [rocce]: http://nbcr.ucsd.edu/wiki/index.php/Computing_Resources_Available_to_Collaborators
 
 chmutil requires Python 2.6/2.7/3 with **pip**. On [Rocce][rocce] python exists, but **pip** is missing. To get around this one can install [Conda][conda] or in the instructions below [Miniconda][conda] which is a stripped down version of Python with **pip** 
