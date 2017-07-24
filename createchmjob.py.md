@@ -186,8 +186,8 @@ chmutil version: 0.8.0
 Tiles: 512x512 with 0x0 overlap
 Disable histogram equalization in CHM: True
 Tasks: 50 tiles per task, 1 tasks(s) per node
-Trained CHM model: /data/churas/testchm/model
-CHM binary: /data/churas/chm_s22.img
+Trained CHM model: /data/<USER>/testchm/model
+CHM binary: /data/<USER>/chm_s22.img
 
 CHM tasks: 100% complete (2 of 2 completed)
 Merge tasks: 0% complete (0 of 2 completed)
@@ -208,6 +208,23 @@ cd "/data/<USER>/testchm/chmrun";qsub -t 1-2 runmerge.rocce
 #### Step 9 Check and wait for job completion (takes ~X to run)
 
 Just like before use **qstat** to wait for job completion. Once done repeat **Step 7** running **checkchmjob.py** to make sure all steps have completed. 
+
+Output of **checkchmjob.py** with **--submit** flag when all jobs have completed:
+
+```Bash
+chmutil version: 0.8.0
+Tiles: 512x512 with 0x0 overlap
+Disable histogram equalization in CHM: True
+Tasks: 50 tiles per task, 1 tasks(s) per node
+Trained CHM model: /data/<USER>/testchm/model
+CHM binary: /data/<USER>/chm_s22.img
+
+CHM tasks: 100% complete (2 of 2 completed)
+Merge tasks: 100% complete (2 of 2 completed)
+
+
+All jobs completed. Have a nice day!
+```
 
 #### Step 10 View results
 
