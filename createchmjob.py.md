@@ -233,3 +233,9 @@ Upon successful run final results will be located under **chmrun/probmaps** here
 ```Bash
 /data/<USER>/testchm/chmrun/probmaps
 ```
+
+**Example:**
+```Bash
+ls /data/<USER>/testchm/chmrun/probmaps
+bubbles_gray2.png  bubbles_gray.png
+```
