@@ -172,8 +172,47 @@ If jobs are **done** then **qstat** will NOT output anything
 
 #### Step 7 Run checkchmjob.py to check and create configuration to run phase two of job
 
+If all jobs have finished as denoted by **qstat** in previous step then lets run **checkchmjob.py** again to generate jobs to finish any failed CHM jobs or to generate merge jobs.
 
-#### Step 8 Check and wait for job completion (takes ~X to run)
+```Bash
+/home/<USER>/miniconda2/bin/checkchmjob.py "/data/<USER>/testchm/chmrun" --submit
+```
+If all CHM jobs finished then output from above command will be similar to this:
 
+```Bash
+Analyzing job. This may take a minute...
 
-#### Step 9 View results
+chmutil version: 0.8.0
+Tiles: 512x512 with 0x0 overlap
+Disable histogram equalization in CHM: True
+Tasks: 50 tiles per task, 1 tasks(s) per node
+Trained CHM model: /data/churas/testchm/model
+CHM binary: /data/churas/chm_s22.img
+
+CHM tasks: 100% complete (2 of 2 completed)
+Merge tasks: 0% complete (0 of 2 completed)
+
+Run this:
+
+ cd "/data/<USER>/testchm/chmrun";qsub -t 1-2 runmerge.rocce
+```
+
+#### Step 8 Submit job to cluster
+
+Run command output from previous step
+
+```Bash
+cd "/data/<USER>/testchm/chmrun";qsub -t 1-2 runmerge.rocce
+```
+
+#### Step 9 Check and wait for job completion (takes ~X to run)
+
+Just like before use **qstat** to wait for job completion. Once done repeat **Step 7** running **checkchmjob.py** to make sure all steps have completed. 
+
+#### Step 10 View results
+
+Upon successful run final results will be located under **chmrun/probmaps** here:
+
+```Bash
+/data/<USER>/testchm/chmrun/probmaps
+```
