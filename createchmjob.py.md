@@ -228,14 +228,14 @@ All jobs completed. Have a nice day!
 
 #### Step 10 View results
 
-Upon successful run final results will be located under **chmrun/probmaps** here:
+Upon successful run final results will be located under **chmrun/chmrun/probmaps** here:
 
 ```Bash
-/data/<USER>/testchm/chmrun/probmaps
+/data/<USER>/testchm/chmrun/chmrun/probmaps
 ```
 
 **Example:**
 ```Bash
-ls /data/<USER>/testchm/chmrun/probmaps
+ls /data/<USER>/testchm/chmrun/chmrun/probmaps
 bubbles_gray2.png  bubbles_gray.png
 ```
