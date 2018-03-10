@@ -3,7 +3,7 @@
 [chm_singularity]: https://github.com/crbs/chm_singularity
 [chmutah]: https://www.sci.utah.edu/software/chm.html
 
-**chmutil** is a set of command line tools to assist in training and running the supervised learning algoritm [Cascaded Hierarchical Model (CHM)][chmutah] via [CHM Singularity Image][chm_singularity] on a large set of input images on HPC resources such as ([Rocce][rocce], and [Comet][comet]).
+**chmutil** is a set of command line tools to assist in training and running the supervised learning algorithm [Cascaded Hierarchical Model (CHM)][chmutah] via [CHM Singularity Image][chm_singularity] on a large set of input images on HPC resources such as ([Rocce][rocce], and [Comet][comet]).
 
 Cartoon overview of what CHM does:
 
